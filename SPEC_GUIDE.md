@@ -11,7 +11,7 @@ Every sentence = one object {"hi": Devanagari for the voice (English brand words
 "rom" words must match what is spoken, same order. Punctuation commas in "rom" create phrase breaks.
 
 ## Voice
-ElevenLabs creative_generate_speech: voice_id sTuFDs5r9KT8f6JSiJbq (Monika Sogam Persuasive Outbound Sales, Hindi female), model eleven_multilingual_v2, generations_count 1 (never twice). Prompt = the "hi" sentences joined with ` <break time="0.7s" /> ` (the pauses are REQUIRED: engine finds sentence boundaries from them). Then creative_get_generations(flow_id, [generation_id]) → preview_url → curl -sL -o specs/dayN.mp3 "<preview_url>".
+ElevenLabs creative_generate_speech: voice_id sTuFDs5r9KT8f6JSiJbq (Monika Sogam Persuasive Outbound Sales, Hindi female), model eleven_v4 (the user's own setting; NOT multilingual_v2 which was too fast), generations_count 1 (never twice). Prompt = the "hi" sentences joined by a BLANK LINE (\n\n), no break tags. Engine finds sentence boundaries from the pauses; verify with align.align that the 8 windows look right. Then creative_get_generations(flow_id, [generation_id]) → preview_url → curl -sL -o specs/dayN.mp3 "<preview_url>".
 
 ## Spec JSON
 {"day":N,"hook":"2-line red hook\nsecond line","sents":[...],"end_at":"s7:aaj","whatsapp_at":"s7:whatsapp","scenes":[ ... ]}
@@ -32,3 +32,8 @@ Keep all text short (≤ 28 chars per line) and Roman Hindi.
 gym, gym_list, rest, rest_list, bb/header, bb/info, bb/photos, bb/about, bb/post, reviewsE, gm_reviews, site_home, geogrid, content39, posts, contentE, google/restaurants_search_aura_mall, google/salon_search_bhopal, google/skin_clinic_search_bhopal, google/gym_search_bhopal, google/hotels_search_bhopal, google/multi_location_chain_map_naveens, google/profile_overview_naveens, google/review_with_photos, google/hotel_lemon_tree_profile. Match the topic's ICP (salon topic → salon_search frame).
 ## QA before publishing (mandatory)
 1) `python3 engine.py spec mp3 out/x.mp4 preview 1 5 12 20 28 33` (must not raise). 2) Build contact sheet of those PNGs (out/pv_*.png), LOOK at it: text fits, pills not overlapping subtitles, right images. 3) After full render: ffprobe duration 25–55 s, volumedetect max ≤ -0.1 dB. 4) Fix and re-render (renders are free; voice is NOT — never regenerate speech unless the text changed).
+
+## VISUAL POLICY (user decision, Dec 15): NO external/AI images, no paid image tools. Everything is drawn in code.
+- Never repeat the same template set two days in a row. Pick by ICP: ill:storefront{icp,mode:empty|busy,name,cap}, ill:street{icp,left,right} (empty vs busy competitor), ill:phone_rank{query,you,start,end} (rank climbs), ill:map_grow{label,pins}, ill:owner{icp,mood:worried|happy|angry,say}, ill:trend{title,labels,up}. icp in restaurant|cafe|salon|clinic|gym|hotel|shop|repair|jeweller.
+- Opening scene should use a NEW-looking illustration (storefront/street/owner), then problem scene (phone_rank/search/stars), then the LocalTuneUp scene (site_home + product screenshots). Mix at least 3 different templates per video.
+- 'gen:<name>' (assets/gen/*.png) still works for already-made images (Day 5 only); do not generate new ones.

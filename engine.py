@@ -2,7 +2,7 @@
 import sys, json, math, re, subprocess, numpy as np
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
 from multiprocessing import Pool
-import align, ill2
+import align, ill2, ill3
 
 W, H, FPS = 1080, 1920, 30
 NAVY = (15, 42, 85); BLUE = (30, 86, 240); GREEN = (40, 180, 90); RED = (225, 60, 60); GREY = (150, 160, 180); YEL = (255, 214, 10)
