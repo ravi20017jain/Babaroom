@@ -1,0 +1,19 @@
+{"day":5,"hook":"Restaurant achha hai,\nphir bhi invisible?",
+ "sents":[
+ {"hi":"आपका रेस्टोरेंट अच्छा है, खाना भी बढ़िया है, फिर भी Google पर क्यों नहीं दिखता?","rom":"Aapka restaurant achha hai, khana bhi badhiya hai, phir bhi Google par kyun nahi dikhta?"},
+ {"hi":"आज लोग भूख लगते ही फ़ोन निकालते हैं, और सर्च करते हैं, रेस्टोरेंट नियर मी।","rom":"Aaj log bhookh lagte hi phone nikalte hain, aur search karte hain, restaurant near me."},
+ {"hi":"जिनकी प्रोफ़ाइल अधूरी होती है, वो लिस्ट में नीचे चले जाते हैं।","rom":"Jinki profile adhoori hoti hai, wo list mein neeche chale jaate hain."},
+ {"hi":"ना सही फ़ोटो, ना मेन्यू की जानकारी, ना रिव्यू के जवाब।","rom":"Na sahi photo, na menu ki jaankari, na review ke jawab."},
+ {"hi":"और ग्राहक सीधा आपके कॉम्पिटीटर के पास चला जाता है।","rom":"Aur grahak seedha aapke competitor ke paas chala jaata hai."},
+ {"hi":"यहीं Local Tuneup आपकी मदद करता है।","rom":"Yahin Local Tuneup aapki madad karta hai."},
+ {"hi":"Local Tuneup आपकी Google प्रोफ़ाइल को पूरा करता है, फ़ोटो और पोस्ट अपडेट रखता है, और रिव्यूज़ पर नज़र रखता है।","rom":"Local Tuneup aapki Google profile ko poora karta hai, photo aur post update rakhta hai, aur reviews par nazar rakhta hai."},
+ {"hi":"अपने रेस्टोरेंट को नक़्शे पर चमकाइए, आज ही Local Tuneup से WhatsApp पर कॉन्टैक्ट कीजिए।","rom":"Apne restaurant ko nakshe par chamkaaiye, aaj hi Local Tuneup se WhatsApp par contact kijiye."}],
+ "end_at":"s7:aaj","whatsapp_at":"s7:whatsapp",
+ "scenes":[
+  {"first":0,"head":"Restaurant achha,\nphir bhi invisible?","beats":[{"vis":"gen:d5_owner"},{"vis":"gen:d5_couple","at":"s1"}],
+   "pills":[{"label":"Achha khana","state":"good","at":"s0:khana"},{"label":"Google par nahi","state":"bad","at":"s0:nahi"}]},
+  {"first":2,"head":"Adhoori profile =\nneeche list mein","beats":[{"vis":"ill:profile","args":{"mode":"bad","name":"Aapka Restaurant","fields":["Photo","Menu","Reviews"],"cap":"Adhoori profile"}},{"vis":"gen:d5_compete","at":"s4"}],
+   "pills":[{"label":"Adhoori profile","state":"bad","at":"s2:adhoori"},{"label":"Sahi photo nahi","state":"bad","at":"s3:photo"},{"label":"Menu info nahi","state":"bad","at":"s3:menu"},{"label":"Competitor ke paas","state":"bad","at":"s4:competitor"}]},
+  {"first":5,"head":"Local Tuneup se\nprofile poori karein","beats":[{"vis":"img:site_home"},{"vis":"img:bb/header","at":"s6:google"},{"vis":"img:bb/photos","at":"s6:photo"},{"vis":"img:reviewsE","at":"s6:reviews"}],
+   "pills":[{"label":"Profile Poora","at":"s6:poora"},{"label":"Photo aur Post","at":"s6:post"},{"label":"Reviews par nazar","at":"s6:nazar"}]}
+ ]}

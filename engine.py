@@ -104,10 +104,20 @@ def logo():
     if _logo is None: _logo = Image.open("assets/logo.png").convert("RGBA")
     return _logo
 
+_GEN = {}
+def _gen(n):
+    if n not in _GEN: _GEN[n] = Image.open("assets/gen/%s.png" % n).convert("RGB")
+    return _GEN[n]
 def beat_img(R, b, t):
     vis = b["vis"]; t0, t1 = b["t0"], b["t1"]
     if vis.startswith("ill:"):
         return ill2.render(vis[4:], max(0.0, t - t0), **b.get("args", {})).resize(CARD[2:])
+    if vis.startswith("gen:"):
+        x, y, w, h = CARD; p = ease((t - t0) / max(0.01, t1 - t0)); src = _gen(vis[4:]); iw, ih = src.size
+        zz = 1 + 0.08 * p; cw = iw / zz; ch = cw * h / w
+        if ch > ih / zz: ch = ih / zz; cw = ch * w / h
+        x0 = (iw - cw) / 2 + (iw - cw) * 0.15 * (p - .5); y0 = (ih - ch) / 2
+        return src.crop((int(x0), int(y0), int(x0 + cw), int(y0 + ch))).resize((w, h), Image.BICUBIC)
     name = vis[4:]; cx, cy, z, box = PRESET.get(name, (768, 369, 1.0, None))
     if "crop" in b: cx, cy, z = b["crop"]
     if "box" in b: box = tuple(b["box"]) if b["box"] else None
