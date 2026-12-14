@@ -1,0 +1,13 @@
+{"next_day": 5,
+ "post_time_ist": "19:00",
+ "ig_account_id": null,
+ "pending_posts": [
+  {"day": 2, "file": "media/Day02.mp4", "topic": "Customer reviews ka importance", "caption": null},
+  {"day": 3, "file": "media/Day03.mp4", "topic": "Google Maps par visible kaise banein", "caption": null},
+  {"day": 4, "file": "media/Day04.mp4", "topic": "Negative review ko ignore karna", "caption": null, "icp": "all"}
+ ],
+ "posted": [],
+ "used_topics": ["day1-shop-not-visible", "day2-reviews", "day3-maps-visibility", "day4-negative-review"],
+ "topic_queue": ["t001","t002","t003","t004","t005","t006","t011","t012","t018","t020","t022","t025","t024","t027","t016","t017","t031","t034","t035","t045","t007","t010","t019","t021","t023","t026","t028","t029","t030","t032","t033","t036","t037","t038","t039","t040","t041","t042","t043","t044","t046","t047","t048","t049","t050","t051","t052","t008","t009","t013","t014","t015"],
+ "notes": "Days 1-4 were made with the earlier hand-built pipeline. Day 1 lacks the music/hook/badge upgrade so it is not queued."
+}

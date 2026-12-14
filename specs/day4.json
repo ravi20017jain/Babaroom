@@ -1,0 +1,19 @@
+{"day":4,"hook":"Kharab review aaya,\naapne kya kiya?",
+ "sents":[
+ {"hi":"आपके बिज़नेस पर एक खराब रिव्यू आया, और आपने उसे इग्नोर कर दिया?","rom":"Aapke business par ek kharab review aaya, aur aapne usse ignore kar diya?"},
+ {"hi":"यह सबसे बड़ी गलती हो सकती है।","rom":"Yeh sabse badi galti ho sakti hai."},
+ {"hi":"क्योंकि नए कस्टमर सिर्फ़ आपकी रेटिंग नहीं, आपका जवाब भी पढ़ते हैं।","rom":"Kyunki naye customers sirf aapki rating nahi, aapka jawab bhi padhte hain."},
+ {"hi":"जब ओनर शांति से रिप्लाई करता है, तो कस्टमर को लगता है कि यहाँ सुनवाई होती है।","rom":"Jab owner shaanti se reply karta hai, to customer ko lagta hai ki yahan sunwayi hoti hai."},
+ {"hi":"और जब कोई रिप्लाई नहीं होता, तो वही रिव्यू आपके बिज़नेस की पहचान बन जाता है।","rom":"Aur jab koi reply nahi hota, to wahi review aapke business ki pehchaan ban jaata hai."},
+ {"hi":"यहीं Local Tuneup आपकी मदद करता है।","rom":"Yahin Local Tuneup aapki madad karta hai."},
+ {"hi":"Local Tuneup आपके Google रिव्यूज़ पर नज़र रखता है, और समय पर रिप्लाई करने में मदद करता है।","rom":"Local Tuneup aapke Google reviews par nazar rakhta hai, aur samay par reply karne mein madad karta hai."},
+ {"hi":"अपनी ऑनलाइन रेपुटेशन को संभालिए, आज ही Local Tuneup से WhatsApp पर कॉन्टैक्ट कीजिए।","rom":"Apni online reputation ko sambhaaliye, aaj hi Local Tuneup se WhatsApp par contact kijiye."}],
+ "end_at":"s7:aaj","whatsapp_at":"s7:whatsapp",
+ "scenes":[
+  {"first":0,"head":"Kharab review ko\nignore karna?","beats":[{"vis":"ill:stars","args":{"rating":1,"text":"Service bahut kharab thi","reply":""}},{"vis":"ill:person","args":{"mood":"sad","bubbles":["?","?","?"],"cap":"Kya yeh theek hai?"},"at":"s1"}],
+   "pills":[{"label":"Kharab Review","state":"bad","at":"s0:kharab"},{"label":"Ignore kiya","state":"bad","at":"s0:ignore"}]},
+  {"first":2,"head":"Customer aapka\njawab padhta hai","beats":[{"vis":"ill:search","args":{"query":"Aapke business ke reviews","cap":"Naya customer reviews dekh raha hai"}},{"vis":"ill:stars","args":{"rating":1,"text":"Service bahut kharab thi","reply":"Humein khed hai, hum ise theek karenge."},"at":"s3"},{"vis":"ill:compare","args":{"lt":"Reply nahi","li":["Shak badhta hai","Bharosa kam"],"rt":"Reply hai","ri":["Sunwayi dikhti hai","Bharosa badhta hai"]},"at":"s4"}],
+   "pills":[{"label":"Naye Customers","at":"s2:naye"},{"label":"Aapka Jawab","at":"s2:jawab"},{"label":"Shaanti se Reply","at":"s3:reply"},{"label":"Bharosa","at":"s3:sunwayi"},{"label":"Reply nahi","state":"bad","at":"s4:reply"}]},
+  {"first":5,"head":"Local Tuneup se\nreviews sambhaaliye","beats":[{"vis":"img:site_home"},{"vis":"img:reviewsE","at":"s6:aapke"},{"vis":"img:gm_reviews","at":"s6:samay"}],
+   "pills":[{"label":"Reviews Monitor","at":"s6:nazar"},{"label":"Samay par Reply","at":"s6:reply"}]}
+ ]}
