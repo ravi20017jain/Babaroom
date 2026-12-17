@@ -158,8 +158,8 @@ def bar(R, d):
 def head(R, c, t, i):
     d = ImageDraw.Draw(c, "RGBA"); H0 = R.sp["scenes"][i]["head"]
     if i == 0 and t < 2.5:
-        a = ease(t / .18) * (1 - ease((t - 1.8) / .35)); sc = 1 + .12 * (1 - ease(t / .35))
-        if a > .01: d.multiline_text((W / 2, 250 + (1 - ease(t / .25)) * 18), R.hook, font=font(int(86 * sc)), fill=(225, 60, 60, int(255 * a)), anchor="ma", align="center", spacing=14)
+        a = 1 - ease((t - 1.8) / .35); sc = 1.0  # fully visible from frame 0 so the Instagram cover shows the hook
+        if a > .01: d.multiline_text((W / 2, 250), R.hook, font=font(int(86 * sc)), fill=(225, 60, 60, int(255 * a)), anchor="ma", align="center", spacing=14)
         ta = ease((t - 2.2) / .35)
         if ta > .01: d.multiline_text((W / 2, 262), H0, font=font(66), fill=NAVY + (int(255 * ta),), anchor="ma", align="center", spacing=14)
         return
