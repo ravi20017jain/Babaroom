@@ -47,13 +47,15 @@ def thumb(out):
     d.text((40, 30), t["l1"], font=f1, fill="white", stroke_width=5, stroke_fill="black")
     f2 = ImageFont.truetype(A, 64); tw = d.textlength(t["banner"], font=f2)
     d.rectangle((40, 190, 40 + tw + 40, 270), fill=(200, 16, 46)); d.text((60, 193), t["banner"], font=f2, fill="white")
-    fp = ImageFont.truetype(IB, 46); tw = d.textlength(NUM, font=fp); bw = tw + 110
-    x0 = W - bw - 30; y0 = H - 138; y1 = H - 24
-    d.rounded_rectangle((x0, y0, W - 30, y1), radius=14, fill=(10, 30, 80), outline=(255, 204, 0), width=4)
-    d.ellipse((x0 + 18, y0 + 16, x0 + 74, y0 + 72), fill=(255, 204, 0))
-    d.text((x0 + 46, y0 + 44), "☎", font=ImageFont.truetype("/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf", 34), fill=(10, 30, 80), anchor="mm")
-    d.text((x0 + 90, y0 + 44), NUM, font=fp, fill="white", anchor="lm")
-    d.text(((x0 + W - 30) / 2, y1 - 22), BRAND, font=ImageFont.truetype(build.INTER_SB, 20), fill="white", anchor="mm")
+    TN = spec.get("thumb_number", NUM); TL = "CALL FOR INFO, BOOK OR UPGRADE"
+    fp = ImageFont.truetype(IB, 62); fl = ImageFont.truetype(IB, 25)
+    tw = max(d.textlength(TN, font=fp), d.textlength(TL, font=fl)); bw = tw + 150
+    x0 = W - bw - 30; y0 = H - 150; y1 = H - 24
+    d.rounded_rectangle((x0, y0, W - 30, y1), radius=16, fill=(10, 30, 80), outline=(255, 204, 0), width=4)
+    d.ellipse((x0 + 20, y0 + 33, x0 + 94, y0 + 107), fill=(255, 204, 0))
+    d.text((x0 + 57, y0 + 68), "\u260e", font=ImageFont.truetype("/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf", 44), fill=(10, 30, 80), anchor="mm")
+    d.text((x0 + 112, y0 + 34), TL, font=fl, fill="white", anchor="lm")
+    d.text((x0 + 112, y0 + 82), TN, font=fp, fill="white", anchor="lm")
     im.convert("RGB").save(out, quality=93)
 
 
@@ -73,4 +75,4 @@ def render():
     print("done", spec["name"])
 
 
-{"cuts": cuts, "build": render}[sys.argv[1]]()
+{"cuts": cuts, "build": render, "thumb": lambda: thumb(spec["name"].replace("_Review", "") + "_Thumbnail.jpg")}[sys.argv[1]]()
