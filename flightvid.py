@@ -56,6 +56,16 @@ def thumb(out):
     d.text((x0 + 57, y0 + 68), "\u260e", font=ImageFont.truetype("/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf", 44), fill=(10, 30, 80), anchor="mm")
     d.text((x0 + 112, y0 + 34), TL, font=fl, fill="white", anchor="lm")
     d.text((x0 + 112, y0 + 82), TN, font=fp, fill="white", anchor="lm")
+    if t.get("inset"):
+        ins = Image.open(f"img/{t['inset']}.jpg").convert("RGB"); iw, ih = 400, 225
+        sc = max(iw / ins.width, ih / ins.height); ins = ins.resize((round(ins.width * sc), round(ins.height * sc)), Image.LANCZOS)
+        ins = ins.crop(((ins.width - iw) // 2, (ins.height - ih) // 2, (ins.width - iw) // 2 + iw, (ins.height - ih) // 2 + ih))
+        lab = t.get("inset_label", "INTERIOR PHOTOS INSIDE"); fi = ImageFont.truetype(IB, 24)
+        ix, iy = 30, H - 24 - ih - 44
+        d.rounded_rectangle((ix - 5, iy - 5, ix + iw + 5, iy + ih + 49), radius=14, fill="white")
+        im.paste(ins, (ix, iy)); d = ImageDraw.Draw(im)
+        d.rectangle((ix, iy + ih, ix + iw, iy + ih + 44), fill=(200, 16, 46))
+        d.text((ix + iw // 2, iy + ih + 22), lab, font=fi, fill="white", anchor="mm")
     im.convert("RGB").save(out, quality=93)
 
 
