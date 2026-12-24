@@ -1,0 +1,11 @@
+{"name":"Delta_A220-300_Review","number":"877-297-0699","brand":"DialAirfares","phone_img":"a220_i",
+ "scenes":[
+  ["a3_n","CABIN REVIEW","DELTA AIRBUS A220-300","First vs Comfort vs Main  |  Is the upgrade worth it?",null,"L"],
+  ["a3_f","THE AIRCRAFT","130 SEATS. 3 CABINS.","Delta First  •  Delta Comfort  •  Delta Main",null,"R"],
+  ["a3_g","DELTA FIRST","12 FIRST CLASS SEATS","The smallest cabin on this aircraft",null,"L"],
+  ["a3_n","DELTA FIRST","20.5 IN WIDE  •  37 IN PITCH","The roomiest seat on the A220-300",null,"R"],
+  ["a220_c","DELTA COMFORT","43 SEATS  •  33-34 IN PITCH","18.6 in wide  •  more legroom than Main",null,"L"],
+  ["a220_i","DELTA MAIN","75 SEATS  •  31-32 IN PITCH","18.6 in wide",null,"R"],
+  ["a3_g","AIRCRAFT FACTS","6 EXITS  •  2 GALLEYS  •  3 LAVS","Listed on Delta's A220-300 page",null,"L"],
+  ["a3_f","UPGRADE TIP","BASIC ECONOMY = NO UPGRADE","Main Cabin can upgrade with cash or SkyMiles",null,"R"]],
+ "thumb":{"img":"a3_f","l1":"DELTA AIRBUS A220-300","banner":"UPGRADE REVIEW","inset":"a220_i"}}
