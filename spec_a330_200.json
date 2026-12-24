@@ -1,0 +1,78 @@
+{
+ "name": "Delta_A330-200_Review",
+ "number": "877-297-0699",
+ "brand": "DialAirfares",
+ "phone_img": "delta_eco",
+ "scenes": [
+  [
+   "hdr",
+   "CABIN REVIEW",
+   "DELTA AIRBUS A330-200",
+   "Delta One vs Premium Select vs Comfort vs Main",
+   null,
+   "L"
+  ],
+  [
+   "nose",
+   "THE AIRCRAFT",
+   "223 SEATS. 4 CABINS.",
+   "Delta One  \u2022  Premium Select  \u2022  Comfort  \u2022  Main",
+   null,
+   "R"
+  ],
+  [
+   "hainan",
+   "DELTA ONE",
+   "34 SEATS  \u2022  19.7 IN  \u2022  80 IN PITCH",
+   "Photo: example business cabin, another airline (not Delta)",
+   null,
+   "L"
+  ],
+  [
+   "hdr",
+   "PREMIUM SELECT",
+   "21 SEATS  \u2022  38 IN PITCH",
+   "18.5 in wide",
+   null,
+   "R"
+  ],
+  [
+   "delta_eco",
+   "DELTA COMFORT",
+   "32 SEATS  \u2022  34 IN PITCH",
+   "18 in wide  \u2022  more legroom than Main",
+   null,
+   "L"
+  ],
+  [
+   "nose",
+   "DELTA MAIN",
+   "136 SEATS  \u2022  31-33 IN PITCH",
+   "18 in wide",
+   null,
+   "R"
+  ],
+  [
+   "hdr",
+   "AIRCRAFT FACTS",
+   "8 EXITS  \u2022  8 GALLEYS  \u2022  6 LAVS",
+   "Listed on Delta's A330-200 page",
+   null,
+   "L"
+  ],
+  [
+   "delta_eco",
+   "UPGRADE TIP",
+   "BASIC ECONOMY = NO UPGRADE",
+   "Main Cabin can upgrade with cash or SkyMiles",
+   null,
+   "R"
+  ]
+ ],
+ "thumb": {
+  "img": "hdr_t",
+  "l1": "DELTA AIRBUS A330-200",
+  "banner": "UPGRADE REVIEW",
+  "inset": "delta_eco"
+ }
+}
