@@ -1,0 +1,11 @@
+{"name":"Delta_A321_Review","number":"877-297-0699","brand":"DialAirfares","phone_img":"cabin",
+ "scenes":[
+  ["e1","CABIN REVIEW","DELTA AIRBUS A321","First vs Comfort vs Main  |  Is the upgrade worth it?",null,"L"],
+  ["e2","THE AIRCRAFT","191 SEATS. 3 CABINS.","Delta First  •  Delta Comfort  •  Delta Main",null,"R"],
+  ["e1","DELTA FIRST","20 FIRST CLASS SEATS","The smallest cabin on this aircraft",null,"L"],
+  ["e2","DELTA FIRST","20.9 IN WIDE  •  35-37 IN PITCH","The roomiest seat on the A321",null,"R"],
+  ["e1","DELTA COMFORT","35 SEATS  •  31-34 IN PITCH","18 in wide  •  more legroom than Main",null,"L"],
+  ["cabin","DELTA MAIN","136 SEATS  •  30-31 IN PITCH","18 in wide  •  Cabin photo: Delta A321neo",null,"R"],
+  ["e2","AIRCRAFT FACTS","8 EXITS  •  4 GALLEYS  •  4 LAVS","Listed on Delta's A321 page",null,"L"],
+  ["e1","UPGRADE TIP","BASIC ECONOMY = NO UPGRADE","Main Cabin can upgrade with cash or SkyMiles",null,"R"]],
+ "thumb":{"img":"e2","l1":"DELTA AIRBUS A321","banner":"UPGRADE REVIEW","inset":"cabin"}}
