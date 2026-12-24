@@ -1,0 +1,11 @@
+{"name":"Delta_CRJ-700_Review","number":"877-297-0699","brand":"DialAirfares","phone_img":"f1",
+ "scenes":[
+  ["b1","CABIN REVIEW","DELTA BOMBARDIER CRJ-700","First vs Comfort vs Main  |  Is the upgrade worth it?",null,"L"],
+  ["b2","THE AIRCRAFT","65 SEATS. 3 CABINS.","Delta First  •  Delta Comfort  •  Delta Main",null,"R"],
+  ["f3","DELTA FIRST","9 FIRST CLASS SEATS","Photo: example CRJ-700 cabin, American Eagle (not Delta)",null,"L"],
+  ["b3","DELTA FIRST","19.6 IN WIDE  •  36 IN PITCH","The roomiest seat on the CRJ-700",null,"R"],
+  ["bh","DELTA COMFORT","12 SEATS  •  34 IN PITCH","17.3 in wide  •  more legroom than Main",null,"L"],
+  ["f1","DELTA MAIN","44 SEATS  •  30-31 IN PITCH","17.3 in wide  •  Photo: example cabin, American Eagle (not Delta)",null,"R"],
+  ["b1","AIRCRAFT FACTS","4 EXITS  •  2 GALLEYS  •  1 LAV","Listed on Delta's CRJ-700 page",null,"L"],
+  ["b2","UPGRADE TIP","BASIC ECONOMY = NO UPGRADE","Main Cabin can upgrade with cash or SkyMiles",null,"R"]],
+ "thumb":{"img":"b1","l1":"DELTA CRJ-700","banner":"UPGRADE REVIEW","inset":"f1"}}
