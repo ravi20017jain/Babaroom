@@ -32,3 +32,6 @@ Only facts from Delta's own pages. Channel = Flight Support ONLY (never the Mark
 
 ## Update Dec 22 2026 (user)
 Phone number is 877-297-0699 (NOT 897). Thumbnail badge: 'CALL FOR INFO, BOOK OR UPGRADE' + number, no brand name (flightvid.py thumb() already does this; set "thumb_number" in spec if needed). Videos with no interior (cabin) photo must NOT be made; user may supply photos in chat. Failed days Dec 16, 19, 20, 21: make up with the next queue items.
+
+## Update Dec 24 2026 (user)
+Thumbnail MUST include the interior-photo inset: set "inset":"<interior img key>" in the spec's "thumb" (flightvid.py draws it bottom-left with label 'INTERIOR PHOTOS INSIDE'). Look at the thumbnail before upload to confirm the inset shows.
