@@ -46,3 +46,8 @@ ElevenLabs: runbook free account had 766 chars left on Dec 25; the second (start
 ### Photo rule update (Dec 25 2026, from Salman)
 - Photos of the same airline's flights/cabins are fine even if the exact aircraft model is not stated or does not match (generic airline cabin, inside-flight, seats), as long as they are free-licence: CC BY / CC BY-SA / CC0 or the airline itself as owner. NO NC/ND.
 - Similar-looking interior/cabin photos are OK. Label them honestly on screen and in the description (e.g. "example cabin, not this exact aircraft") and always add credit lines (author, licence, Wikimedia Commons).
+
+### Exterior photo rule (Dec 25 2026, from Salman)
+- Do not reuse the same exterior photo (e.g. N104NN) in every video. Use a different Commons-licensed (CC BY / CC BY-SA / CC0) exterior photo per aircraft type, ideally the real type. Check licence + author on the Commons file page; blur registration / model markings.
+- Candidate Commons categories: Boeing_777-200ER_of_American_Airlines, Boeing_777-300ER_of_American_Airlines, Boeing_787-9_of_American_Airlines (files Boeing_787-9_American_Airlines_01/02/08.jpg). Wikimedia downloads (upload.wikimedia.org) are usually HTTP 429 from the sandbox: if a download fails, ask Salman to attach the photo instead of retrying.
+- Already uploaded American videos (737-800, A319, A320, A321neo, A321, A321 Transcon, A321XLR) are done; N104NN exterior was used in A321, A321 Transcon, A321XLR.
