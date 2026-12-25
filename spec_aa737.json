@@ -1,0 +1,10 @@
+{"name":"American_737-800_Review","number":"833-861-7710","brand":"DialAirfares","phone_img":"ext1",
+ "scenes":[
+  ["ext1","CABIN REVIEW","AMERICAN BOEING 737-800","First vs Main Cabin Extra vs Main Cabin",null,"L"],
+  ["cab_a","THE AIRCRAFT","172 SEATS. 3 CABINS.","First  \u2022  Main Cabin Extra  \u2022  Main Cabin",null,"R"],
+  ["ext1","AMERICAN FIRST","16 SEATS  \u2022  37 IN PITCH","20-21 in wide  \u2022  exterior photo shown",null,"L"],
+  ["cab_b","MAIN CABIN EXTRA","24 SEATS  \u2022  34 IN PITCH","17.8 in wide  \u2022  bulkhead and exit rows",null,"R"],
+  ["cab_c","MAIN CABIN","132 SEATS  \u2022  30 IN PITCH","16.6-17.8 in wide",null,"L"],
+  ["cab_a","ON BOARD","WI-FI  \u2022  POWER  \u2022  ENTERTAINMENT","Personal device, per American's 737-800 page",null,"R"],
+  ["cab_b","GOOD TO KNOW","CABIN PHOTOS ARE OLDER","Today's seats may look different  \u2022  check your seat map",null,"L"]],
+ "thumb":{"img":"ext1","l1":"AMERICAN BOEING 737-800","banner":"FIRST VS MAIN CABIN","inset":"cab_a"},"thumb_number":"833-861-7710"}
