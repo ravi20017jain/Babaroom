@@ -1,0 +1,71 @@
+{
+ "name": "American_A321XLR_Review",
+ "number": "833-861-7710",
+ "brand": "DialAirfares",
+ "phone_img": "xsuite",
+ "scenes": [
+  [
+   "ext",
+   "CABIN REVIEW",
+   "AMERICAN AIRBUS A321XLR",
+   "Four cabins \u2022 example A321 photo",
+   null,
+   "L"
+  ],
+  [
+   "card_all",
+   "THE AIRCRAFT",
+   "155 SEATS. 4 CABINS.",
+   "Suite \u2022 Premium Economy \u2022 Extra \u2022 Main",
+   null,
+   "R"
+  ],
+  [
+   "xsuite",
+   "FLAGSHIP SUITE",
+   "20 SEATS \u2022 LIE-FLAT",
+   "21 in wide \u2022 Flagship Suite",
+   null,
+   "L"
+  ],
+  [
+   "xpe",
+   "PREMIUM ECONOMY",
+   "12 SEATS \u2022 38 IN PITCH",
+   "21.3 in wide \u2022 Premium Economy",
+   null,
+   "R"
+  ],
+  [
+   "card_mce",
+   "MAIN CABIN EXTRA",
+   "12 SEATS \u2022 34+ IN PITCH",
+   "16.6-18.7 in wide",
+   null,
+   "L"
+  ],
+  [
+   "xmain",
+   "MAIN CABIN",
+   "111 SEATS \u2022 32 IN PITCH",
+   "16.3-18.7 in wide \u2022 Main Cabin",
+   null,
+   "R"
+  ],
+  [
+   "card_conn",
+   "ON BOARD",
+   "WI-FI \u2022 POWER \u2022 SEATBACK SCREEN",
+   "Per American's A321XLR page",
+   null,
+   "L"
+  ]
+ ],
+ "thumb": {
+  "img": "thumbbg",
+  "l1": "AMERICAN AIRBUS A321XLR",
+  "banner": "SUITE VS MAIN CABIN",
+  "inset": "xsuite"
+ },
+ "thumb_number": "833-861-7710"
+}
