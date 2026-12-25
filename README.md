@@ -42,3 +42,7 @@ Order file: orders/American_Aircraft_Video_Production_Orders.docx (text copy: or
 Done so far (state.json "american_done"): 737-800, A319. Number on screen: 833-861-7710 (thumb_number). Brand disclosure: DialAirfares is not affiliated with American Airlines.
 Same builder (flightvid.py) and ElevenLabs flow as Delta. Photos: only CC BY / CC BY-SA / CC0; Flickr static images often 403 and upload.wikimedia.org often 429 from the sandbox - then ask the user to attach photos. Flickr photos whose CURRENT licence is NC/ND (e.g. Edward Russell erussell1984) are a licence conflict - flag before use. Never show another aircraft's cabin as this aircraft's; label example cabins. The docx briefs ask for screen-recording style walkthroughs of the aa.com accordion; the videos made so far are narrated photo videos - confirm with the user which style they want.
 ElevenLabs: runbook free account had 766 chars left on Dec 25; the second (starter) connector account was used for American voiceovers (voice iLODXmmvhNvcXUUOnMgO, eleven_multilingual_v2).
+
+### Photo rule update (Dec 25 2026, from Salman)
+- Photos of the same airline's flights/cabins are fine even if the exact aircraft model is not stated or does not match (generic airline cabin, inside-flight, seats), as long as they are free-licence: CC BY / CC BY-SA / CC0 or the airline itself as owner. NO NC/ND.
+- Similar-looking interior/cabin photos are OK. Label them honestly on screen and in the description (e.g. "example cabin, not this exact aircraft") and always add credit lines (author, licence, Wikimedia Commons).
