@@ -51,3 +51,6 @@ ElevenLabs: runbook free account had 766 chars left on Dec 25; the second (start
 - Do not reuse the same exterior photo (e.g. N104NN) in every video. Use a different Commons-licensed (CC BY / CC BY-SA / CC0) exterior photo per aircraft type, ideally the real type. Check licence + author on the Commons file page; blur registration / model markings.
 - Candidate Commons categories: Boeing_777-200ER_of_American_Airlines, Boeing_777-300ER_of_American_Airlines, Boeing_787-9_of_American_Airlines (files Boeing_787-9_American_Airlines_01/02/08.jpg). Wikimedia downloads (upload.wikimedia.org) are usually HTTP 429 from the sandbox: if a download fails, ask Salman to attach the photo instead of retrying.
 - Already uploaded American videos (737-800, A319, A320, A321neo, A321, A321 Transcon, A321XLR) are done; N104NN exterior was used in A321, A321 Transcon, A321XLR.
+
+### Upload fallback (Dec 25 2026, from Salman)
+- Zapier youtube_upload_video is often "throttled". If an upload does not go through, ALWAYS send Salman the manual-upload pack (Title, Description, Tags, Video URL, Thumbnail URL + the files) in the same reply. Salman uploads manually, then Claude checks the channel (youtube_make_api_get_request search forMine) and marks the aircraft done in state.json.
