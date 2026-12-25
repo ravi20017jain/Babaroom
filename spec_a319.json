@@ -1,0 +1,10 @@
+{"name":"American_A319_Review","number":"833-861-7710","brand":"DialAirfares","phone_img":"cab_b",
+ "scenes":[
+  ["cab_a","CABIN REVIEW","AMERICAN AIRBUS A319","First vs Main Cabin Extra vs Main Cabin",null,"L"],
+  ["cab_b","THE AIRCRAFT","128 OR 132 SEATS","3 layouts  \u2022  First  \u2022  Main Cabin Extra  \u2022  Main Cabin",null,"R"],
+  ["cab_a","AMERICAN FIRST","8 OR 12 SEATS  \u2022  37-38 IN PITCH","21 in wide  \u2022  example cabin photo, not First",null,"L"],
+  ["cab_b","MAIN CABIN EXTRA","24 SEATS  \u2022  34 IN PITCH","17.5-18.7 in wide  \u2022  bulkhead and exit rows",null,"R"],
+  ["cab_a","MAIN CABIN","96 SEATS  \u2022  30 IN PITCH","17.2-18.7 in wide  \u2022  depends on layout",null,"L"],
+  ["cab_b","ON BOARD","WI-FI  \u2022  POWER  \u2022  ENTERTAINMENT","Personal device or seatback screen, by layout",null,"R"],
+  ["cab_a","GOOD TO KNOW","EXAMPLE CABIN PHOTOS","Your seats may look different  \u2022  check your seat map",null,"L"]],
+ "thumb":{"img":"cab_a","l1":"AMERICAN AIRBUS A319","banner":"FIRST VS MAIN CABIN","inset":"cab_b"},"thumb_number":"833-861-7710"}
