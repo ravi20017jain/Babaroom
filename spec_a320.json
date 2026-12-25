@@ -1,0 +1,10 @@
+{"name":"American_A320_Review","number":"833-861-7710","brand":"DialAirfares","phone_img":"cab",
+ "scenes":[
+  ["cab","CABIN REVIEW","AMERICAN AIRBUS A320","First vs Main Cabin Extra vs Main Cabin",null,"L"],
+  ["card_all","THE AIRCRAFT","150 SEATS. 3 CABINS.","First  \u2022  Main Cabin Extra  \u2022  Main Cabin",null,"R"],
+  ["card_first","AMERICAN FIRST","12 SEATS  \u2022  36 IN PITCH","21 in wide",null,"L"],
+  ["card_mce","MAIN CABIN EXTRA","18 SEATS  \u2022  BULKHEAD, EXIT ROW","16.5-18 in wide",null,"R"],
+  ["card_main","MAIN CABIN","120 SEATS  \u2022  31-32 IN PITCH","16.5-18 in wide",null,"L"],
+  ["card_conn","ON BOARD","WI-FI  \u2022  POWER  \u2022  ENTERTAINMENT","Personal device, per American's A320 page",null,"R"],
+  ["cab","GOOD TO KNOW","EXAMPLE A320 CABIN (NOT AMERICAN)","Your seats may look different  \u2022  check your seat map",null,"L"]],
+ "thumb":{"img":"thumbbg","l1":"AMERICAN AIRBUS A320","banner":"FIRST VS MAIN CABIN","inset":"cab"},"thumb_number":"833-861-7710"}
