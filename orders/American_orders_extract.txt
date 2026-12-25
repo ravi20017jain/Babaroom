@@ -1,0 +1,1003 @@
+AMERICAN AIRLINESAIRCRAFT VIDEO PRODUCTION ORDERS
+17 individual aircraft briefs | Official fleet page reference
+Purpose: This document is an instruction and production-order file for a video editor. It does NOT contain or generate finished videos. Create one separate aircraft walkthrough video for each model/configuration listed below.
+Important production instructions
+Open the official American Airlines aircraft page: https://www.aa.com/web/i18n/travel-info/experience/planes/planes.html
+Find the aircraft model in the correct manufacturer section (Airbus, Boeing, Bombardier or Embraer).
+Click the aircraft name / expand control to open its details. Do not rely only on the page's already-visible text.
+Record the expanded page on screen in the same style as the supplied reference screenshot: aircraft heading, seat total, cabin table and cargo compartment.
+Scroll through the full expanded section so every cabin row and cargo row is visible. If a model has multiple versions, show each version separately.
+Use the official page's exact figures and labels. Do not invent missing entertainment, power, Wi-Fi or seat details.
+Use aircraft-specific interior and exterior visuals only when correctly identified. Do not present another aircraft's cabin as this model's actual cabin.
+Deliver one finished video per aircraft brief. Suggested format: 16:9 landscape, 1080p, clear cursor movement, readable zooms and captions.
+Reference screenshot supplied by the requester
+Aircraft order list
+01. Airbus A319 — 128 seats (Version 1); 128 seats (Version 2); 132 seats (Version 3)
+02. Airbus A320 — 150 seats
+03. Airbus A321 — 190 seats
+04. Airbus A321 Transcon — 102 seats
+05. Airbus A321neo — 196 seats
+06. Airbus A321XLR — 155 seats
+07. Boeing 737-800 — 172 seats
+08. Boeing 737 MAX 8 — 172 seats
+09. Boeing 777-200 — 273 seats
+10. Boeing 777-300ER — Version 1 – 304 seats; Version 2 – 330 seats
+11. Boeing 787-8 — 234 seats
+12. Boeing 787-9 — Version 1 – 285 seats; Version 2 – 244 seats
+13. Bombardier CRJ700 — 65 seats
+14. Bombardier CRJ900 — 76–79 seats
+15. Embraer E145 — 50 seats
+16. Embraer E170 — 65 seats
+17. Embraer E175 — 76 seats
+VIDEO ORDER 01 — Airbus A319
+Aircraft / configuration: Airbus A319
+Seat total shown on AA page: 128 seats (Version 1); 128 seats (Version 2); 132 seats (Version 3)
+Production status: Create video from the instructions below — do not substitute a different aircraft model.
+Required screen-recording sequence
+Navigate to the official AA planes page and locate Airbus A319 under its manufacturer heading.
+Click the Airbus A319 accordion / expand control so its full specification panel opens.
+Pause on the expanded heading and total seat count; zoom in enough for the model name and seat total to be readable.
+Move down to the cabin table. Show every cabin class and all columns: seat count, seat pitch, seat width, Wi-Fi, entertainment and power.
+If multiple versions are listed, show each version heading and its complete table before moving on.
+Scroll to the Cargo compartment table and show each door row, dimensions and weight limits.
+Finish with a short full-page view or title card naming the aircraft. Do not claim a video has been created by this document.
+Cabin configuration data to verify on screen
+Cabin class / version
+Seats
+Seat pitch
+Seat width
+Wi-Fi
+Entertainment
+Power
+Version 1 – First
+8
+38 in
+21 in
+Available
+Personal device
+Available
+Version 1 – Main Cabin Extra
+24
+34 in; bulkhead/exit row
+17.7 in
+Available
+Personal device
+Available
+Version 1 – Main Cabin
+96
+30 in
+17.3–18 in
+Available
+Personal device
+Available
+Version 2 – First
+8
+38 in
+21 in
+Available
+Seatback screen
+Available
+Version 2 – Main Cabin Extra
+24
+34 in; bulkhead/exit row
+17.7 in
+Available
+Seatback screen
+Available
+Version 2 – Main Cabin
+96
+30 in
+17.3–17.7 in
+Available
+Seatback screen
+Available
+Version 3 – First
+12
+37 in
+21 in
+Available
+Personal device
+Available
+Version 3 – Main Cabin Extra
+24
+34 in; bulkhead/exit row
+17.5–18.7 in
+Available
+Personal device
+Available
+Version 3 – Main Cabin
+96
+30 in
+17.2–18.7 in
+Available
+Personal device
+Available
+Cargo compartment (show this section): Forward: 48 × 71 in, 350 lb max; Aft: 48 × 71 in, 350 lb max; Bulk: 30 × 37 in, 350 lb max.
+Editor notes
+Keep the browser page and expanded accordion visible during the specification walkthrough.
+Use readable zoom/crops; do not crop out column headings or units.
+Preserve the exact values shown on the live official page. If the page changes, follow the live page and flag differences before editing.
+Add licensed aircraft photos/video only after checking the individual asset's license and attribution requirements.
+Official source: https://www.aa.com/web/i18n/travel-info/experience/planes/planes.html
+VIDEO ORDER 02 — Airbus A320
+Aircraft / configuration: Airbus A320
+Seat total shown on AA page: 150 seats
+Production status: Create video from the instructions below — do not substitute a different aircraft model.
+Required screen-recording sequence
+Navigate to the official AA planes page and locate Airbus A320 under its manufacturer heading.
+Click the Airbus A320 accordion / expand control so its full specification panel opens.
+Pause on the expanded heading and total seat count; zoom in enough for the model name and seat total to be readable.
+Move down to the cabin table. Show every cabin class and all columns: seat count, seat pitch, seat width, Wi-Fi, entertainment and power.
+If multiple versions are listed, show each version heading and its complete table before moving on.
+Scroll to the Cargo compartment table and show each door row, dimensions and weight limits.
+Finish with a short full-page view or title card naming the aircraft. Do not claim a video has been created by this document.
+Cabin configuration data to verify on screen
+Cabin class / version
+Seats
+Seat pitch
+Seat width
+Wi-Fi
+Entertainment
+Power
+First
+12
+36 in
+21 in
+Available
+Personal device
+Available
+Main Cabin Extra
+18
+Bulkhead/exit row
+16.5–18 in
+Available
+Personal device
+Available
+Main Cabin
+120
+31–32 in
+16.5–18 in
+Available
+Personal device
+Available
+Cargo compartment (show this section): Forward: 48 × 71 in, 350 lb max; Aft: 48 × 71 in, 350 lb max; Bulk: 30 × 37 in, 350 lb max.
+Editor notes
+Keep the browser page and expanded accordion visible during the specification walkthrough.
+Use readable zoom/crops; do not crop out column headings or units.
+Preserve the exact values shown on the live official page. If the page changes, follow the live page and flag differences before editing.
+Add licensed aircraft photos/video only after checking the individual asset's license and attribution requirements.
+Official source: https://www.aa.com/web/i18n/travel-info/experience/planes/planes.html
+VIDEO ORDER 03 — Airbus A321
+Aircraft / configuration: Airbus A321
+Seat total shown on AA page: 190 seats
+Production status: Create video from the instructions below — do not substitute a different aircraft model.
+Required screen-recording sequence
+Navigate to the official AA planes page and locate Airbus A321 under its manufacturer heading.
+Click the Airbus A321 accordion / expand control so its full specification panel opens.
+Pause on the expanded heading and total seat count; zoom in enough for the model name and seat total to be readable.
+Move down to the cabin table. Show every cabin class and all columns: seat count, seat pitch, seat width, Wi-Fi, entertainment and power.
+If multiple versions are listed, show each version heading and its complete table before moving on.
+Scroll to the Cargo compartment table and show each door row, dimensions and weight limits.
+Finish with a short full-page view or title card naming the aircraft. Do not claim a video has been created by this document.
+Cabin configuration data to verify on screen
+Cabin class / version
+Seats
+Seat pitch
+Seat width
+Wi-Fi
+Entertainment
+Power
+First
+20
+37 in
+21 in
+Available
+Personal device
+Available
+Main Cabin Extra
+35
+34 in; bulkhead/exit row
+16.6–18.7 in
+Available
+Personal device
+Available
+Main Cabin
+135
+30 in
+16.3–18.7 in
+Available
+Personal device
+Available
+Cargo compartment (show this section): Forward: 48 × 71 in, 350 lb max; Aft: 48 × 71 in, 350 lb max; Bulk: 30 × 37 in, 350 lb max.
+Editor notes
+Keep the browser page and expanded accordion visible during the specification walkthrough.
+Use readable zoom/crops; do not crop out column headings or units.
+Preserve the exact values shown on the live official page. If the page changes, follow the live page and flag differences before editing.
+Add licensed aircraft photos/video only after checking the individual asset's license and attribution requirements.
+Official source: https://www.aa.com/web/i18n/travel-info/experience/planes/planes.html
+VIDEO ORDER 04 — Airbus A321 Transcon
+Aircraft / configuration: Airbus A321 Transcon
+Seat total shown on AA page: 102 seats
+Production status: Create video from the instructions below — do not substitute a different aircraft model.
+Required screen-recording sequence
+Navigate to the official AA planes page and locate Airbus A321 Transcon under its manufacturer heading.
+Click the Airbus A321 Transcon accordion / expand control so its full specification panel opens.
+Pause on the expanded heading and total seat count; zoom in enough for the model name and seat total to be readable.
+Move down to the cabin table. Show every cabin class and all columns: seat count, seat pitch, seat width, Wi-Fi, entertainment and power.
+If multiple versions are listed, show each version heading and its complete table before moving on.
+Scroll to the Cargo compartment table and show each door row, dimensions and weight limits.
+Finish with a short full-page view or title card naming the aircraft. Do not claim a video has been created by this document.
+Cabin configuration data to verify on screen
+Cabin class / version
+Seats
+Seat pitch
+Seat width
+Wi-Fi
+Entertainment
+Power
+Flagship First
+10
+Lie-flat
+21 in
+Available
+Seatback screen
+Available
+Flagship Business
+20
+Lie-flat
+19 in
+Available
+Seatback screen
+Available
+Main Cabin Extra
+36
+35 in; bulkhead
+17.3–17.7 in
+Available
+Seatback screen
+Available
+Main Cabin
+36
+31 in
+17.3–17.7 in
+Available
+Seatback screen
+Available
+Cargo compartment (show this section): Forward: 48 × 71 in, 350 lb max; Aft: 48 × 71 in, 350 lb max; Bulk: 30 × 37 in, 350 lb max.
+Editor notes
+Keep the browser page and expanded accordion visible during the specification walkthrough.
+Use readable zoom/crops; do not crop out column headings or units.
+Preserve the exact values shown on the live official page. If the page changes, follow the live page and flag differences before editing.
+Add licensed aircraft photos/video only after checking the individual asset's license and attribution requirements.
+Official source: https://www.aa.com/web/i18n/travel-info/experience/planes/planes.html
+VIDEO ORDER 05 — Airbus A321neo
+Aircraft / configuration: Airbus A321neo
+Seat total shown on AA page: 196 seats
+Production status: Create video from the instructions below — do not substitute a different aircraft model.
+Required screen-recording sequence
+Navigate to the official AA planes page and locate Airbus A321neo under its manufacturer heading.
+Click the Airbus A321neo accordion / expand control so its full specification panel opens.
+Pause on the expanded heading and total seat count; zoom in enough for the model name and seat total to be readable.
+Move down to the cabin table. Show every cabin class and all columns: seat count, seat pitch, seat width, Wi-Fi, entertainment and power.
+If multiple versions are listed, show each version heading and its complete table before moving on.
+Scroll to the Cargo compartment table and show each door row, dimensions and weight limits.
+Finish with a short full-page view or title card naming the aircraft. Do not claim a video has been created by this document.
+Cabin configuration data to verify on screen
+Cabin class / version
+Seats
+Seat pitch
+Seat width
+Wi-Fi
+Entertainment
+Power
+First
+20
+37 in
+21 in
+Available
+Personal device
+Available
+Main Cabin Extra
+35
+34–39 in
+16.6–18.7 in
+Available
+Personal device
+Available
+Main Cabin
+141
+30 in
+16.3–18.7 in
+Available
+Personal device
+Available
+Cargo compartment (show this section): Forward: 48 × 71 in, 350 lb max; Aft: 48 × 71 in, 350 lb max; Bulk: 30 × 37 in, 350 lb max.
+Editor notes
+Keep the browser page and expanded accordion visible during the specification walkthrough.
+Use readable zoom/crops; do not crop out column headings or units.
+Preserve the exact values shown on the live official page. If the page changes, follow the live page and flag differences before editing.
+Add licensed aircraft photos/video only after checking the individual asset's license and attribution requirements.
+Official source: https://www.aa.com/web/i18n/travel-info/experience/planes/planes.html
+VIDEO ORDER 06 — Airbus A321XLR
+Aircraft / configuration: Airbus A321XLR
+Seat total shown on AA page: 155 seats
+Production status: Create video from the instructions below — do not substitute a different aircraft model.
+Required screen-recording sequence
+Navigate to the official AA planes page and locate Airbus A321XLR under its manufacturer heading.
+Click the Airbus A321XLR accordion / expand control so its full specification panel opens.
+Pause on the expanded heading and total seat count; zoom in enough for the model name and seat total to be readable.
+Move down to the cabin table. Show every cabin class and all columns: seat count, seat pitch, seat width, Wi-Fi, entertainment and power.
+If multiple versions are listed, show each version heading and its complete table before moving on.
+Scroll to the Cargo compartment table and show each door row, dimensions and weight limits.
+Finish with a short full-page view or title card naming the aircraft. Do not claim a video has been created by this document.
+Cabin configuration data to verify on screen
+Cabin class / version
+Seats
+Seat pitch
+Seat width
+Wi-Fi
+Entertainment
+Power
+Flagship Suite
+20
+Lie-flat
+21 in
+Available
+Seatback screen
+Available
+Premium Economy
+12
+38 in
+21.3 in
+Available
+Seatback screen
+Available
+Main Cabin Extra
+12
+34+ in
+16.6–18.7 in
+Available
+Seatback screen
+Available
+Main Cabin
+111
+32 in
+16.3–18.7 in
+Available
+Seatback screen
+Available
+Cargo compartment (show this section): Forward: 48 × 71 in, 350 lb max; Aft: 48 × 71 in, 350 lb max; Bulk: 30 × 37 in, 350 lb max.
+Editor notes
+Keep the browser page and expanded accordion visible during the specification walkthrough.
+Use readable zoom/crops; do not crop out column headings or units.
+Preserve the exact values shown on the live official page. If the page changes, follow the live page and flag differences before editing.
+Add licensed aircraft photos/video only after checking the individual asset's license and attribution requirements.
+Official source: https://www.aa.com/web/i18n/travel-info/experience/planes/planes.html
+VIDEO ORDER 07 — Boeing 737-800
+Aircraft / configuration: Boeing 737-800
+Seat total shown on AA page: 172 seats
+Production status: Create video from the instructions below — do not substitute a different aircraft model.
+Required screen-recording sequence
+Navigate to the official AA planes page and locate Boeing 737-800 under its manufacturer heading.
+Click the Boeing 737-800 accordion / expand control so its full specification panel opens.
+Pause on the expanded heading and total seat count; zoom in enough for the model name and seat total to be readable.
+Move down to the cabin table. Show every cabin class and all columns: seat count, seat pitch, seat width, Wi-Fi, entertainment and power.
+If multiple versions are listed, show each version heading and its complete table before moving on.
+Scroll to the Cargo compartment table and show each door row, dimensions and weight limits.
+Finish with a short full-page view or title card naming the aircraft. Do not claim a video has been created by this document.
+Cabin configuration data to verify on screen
+Cabin class / version
+Seats
+Seat pitch
+Seat width
+Wi-Fi
+Entertainment
+Power
+First
+16
+37 in
+20–21 in
+Available
+Personal device
+Available
+Main Cabin Extra
+24
+34 in; bulkhead/exit row
+17.8 in
+Available
+Personal device
+Available
+Main Cabin
+132
+30 in
+16.6–17.8 in
+Available
+Personal device
+Available
+Cargo compartment (show this section): Forward: 33 × 48 in, 350 lb max; Aft: 33 × 48 in, 350 lb max.
+Editor notes
+Keep the browser page and expanded accordion visible during the specification walkthrough.
+Use readable zoom/crops; do not crop out column headings or units.
+Preserve the exact values shown on the live official page. If the page changes, follow the live page and flag differences before editing.
+Add licensed aircraft photos/video only after checking the individual asset's license and attribution requirements.
+Official source: https://www.aa.com/web/i18n/travel-info/experience/planes/planes.html
+VIDEO ORDER 08 — Boeing 737 MAX 8
+Aircraft / configuration: Boeing 737 MAX 8
+Seat total shown on AA page: 172 seats
+Production status: Create video from the instructions below — do not substitute a different aircraft model.
+Required screen-recording sequence
+Navigate to the official AA planes page and locate Boeing 737 MAX 8 under its manufacturer heading.
+Click the Boeing 737 MAX 8 accordion / expand control so its full specification panel opens.
+Pause on the expanded heading and total seat count; zoom in enough for the model name and seat total to be readable.
+Move down to the cabin table. Show every cabin class and all columns: seat count, seat pitch, seat width, Wi-Fi, entertainment and power.
+If multiple versions are listed, show each version heading and its complete table before moving on.
+Scroll to the Cargo compartment table and show each door row, dimensions and weight limits.
+Finish with a short full-page view or title card naming the aircraft. Do not claim a video has been created by this document.
+Cabin configuration data to verify on screen
+Cabin class / version
+Seats
+Seat pitch
+Seat width
+Wi-Fi
+Entertainment
+Power
+First
+16
+37 in
+20–21 in
+Available
+Personal device
+Available
+Main Cabin Extra
+24
+34 in; bulkhead/exit row
+17.8 in
+Available
+Personal device
+Available
+Main Cabin
+132
+30 in
+16.6–17.8 in
+Available
+Personal device
+Available
+Cargo compartment (show this section): Forward: 35 × 48 in, 350 lb max; Aft: 33 × 48 in, 350 lb max.
+Editor notes
+Keep the browser page and expanded accordion visible during the specification walkthrough.
+Use readable zoom/crops; do not crop out column headings or units.
+Preserve the exact values shown on the live official page. If the page changes, follow the live page and flag differences before editing.
+Add licensed aircraft photos/video only after checking the individual asset's license and attribution requirements.
+Official source: https://www.aa.com/web/i18n/travel-info/experience/planes/planes.html
+VIDEO ORDER 09 — Boeing 777-200
+Aircraft / configuration: Boeing 777-200
+Seat total shown on AA page: 273 seats
+Production status: Create video from the instructions below — do not substitute a different aircraft model.
+Required screen-recording sequence
+Navigate to the official AA planes page and locate Boeing 777-200 under its manufacturer heading.
+Click the Boeing 777-200 accordion / expand control so its full specification panel opens.
+Pause on the expanded heading and total seat count; zoom in enough for the model name and seat total to be readable.
+Move down to the cabin table. Show every cabin class and all columns: seat count, seat pitch, seat width, Wi-Fi, entertainment and power.
+If multiple versions are listed, show each version heading and its complete table before moving on.
+Scroll to the Cargo compartment table and show each door row, dimensions and weight limits.
+Finish with a short full-page view or title card naming the aircraft. Do not claim a video has been created by this document.
+Cabin configuration data to verify on screen
+Cabin class / version
+Seats
+Seat pitch
+Seat width
+Wi-Fi
+Entertainment
+Power
+Flagship Business
+37
+Lie-flat
+21.9 in
+Available
+Seatback screen
+Available
+Premium Economy
+24
+38 in
+18.5 in
+Available
+Seatback screen
+Available
+Main Cabin Extra
+66
+34 in
+18.1 in
+Available
+Seatback screen
+Available
+Main Cabin
+146
+31 in
+17.1–18.1 in
+Available
+Seatback screen
+Available
+Cargo compartment (show this section): Bulk: 45 × 36 in, 500 lb max; Cargo ULD container: 58 × 73 in, 500 lb max.
+Editor notes
+Keep the browser page and expanded accordion visible during the specification walkthrough.
+Use readable zoom/crops; do not crop out column headings or units.
+Preserve the exact values shown on the live official page. If the page changes, follow the live page and flag differences before editing.
+Add licensed aircraft photos/video only after checking the individual asset's license and attribution requirements.
+Official source: https://www.aa.com/web/i18n/travel-info/experience/planes/planes.html
+VIDEO ORDER 10 — Boeing 777-300ER
+Aircraft / configuration: Boeing 777-300ER
+Seat total shown on AA page: Version 1 – 304 seats; Version 2 – 330 seats
+Production status: Create video from the instructions below — do not substitute a different aircraft model.
+Required screen-recording sequence
+Navigate to the official AA planes page and locate Boeing 777-300ER under its manufacturer heading.
+Click the Boeing 777-300ER accordion / expand control so its full specification panel opens.
+Pause on the expanded heading and total seat count; zoom in enough for the model name and seat total to be readable.
+Move down to the cabin table. Show every cabin class and all columns: seat count, seat pitch, seat width, Wi-Fi, entertainment and power.
+If multiple versions are listed, show each version heading and its complete table before moving on.
+Scroll to the Cargo compartment table and show each door row, dimensions and weight limits.
+Finish with a short full-page view or title card naming the aircraft. Do not claim a video has been created by this document.
+Cabin configuration data to verify on screen
+Cabin class / version
+Seats
+Seat pitch
+Seat width
+Wi-Fi
+Entertainment
+Power
+Version 1 – Flagship Business
+60
+Lie-flat
+20.5–21.5 in
+Available
+Seatback screen
+Available
+Version 1 – Premium Economy
+28
+38 in
+18.5 in
+Available
+Seatback screen
+Available
+Version 1 – Main Cabin Extra
+28
+34 in
+18.1 in
+Available
+Seatback screen
+Available
+Version 1 – Main Cabin
+188
+31 in
+16.2–18.1 in
+Available
+Seatback screen
+Available
+Version 2 – Flagship Suite Preferred
+8
+Lie-flat
+21–22 in
+Available
+Seatback screen + Bluetooth
+Available
+Version 2 – Flagship Suite
+62
+Lie-flat
+21 in
+Available
+Seatback screen + Bluetooth
+Available
+Version 2 – Premium Economy
+44
+38 in
+19 in
+Available
+Seatback screen + Bluetooth
+Available
+Version 2 – Main Cabin Extra
+30
+34 in
+17 in
+Available
+Seatback screen + Bluetooth
+Available
+Version 2 – Main Cabin
+186
+31 in
+17 in
+Available
+Seatback screen + Bluetooth
+Available
+Cargo compartment (show this section): Bulk: 45 × 36 in, 500 lb max; Cargo ULD container: 58 × 73 in, 500 lb max.
+Editor notes
+Keep the browser page and expanded accordion visible during the specification walkthrough.
+Use readable zoom/crops; do not crop out column headings or units.
+Preserve the exact values shown on the live official page. If the page changes, follow the live page and flag differences before editing.
+Add licensed aircraft photos/video only after checking the individual asset's license and attribution requirements.
+Official source: https://www.aa.com/web/i18n/travel-info/experience/planes/planes.html
+VIDEO ORDER 11 — Boeing 787-8
+Aircraft / configuration: Boeing 787-8
+Seat total shown on AA page: 234 seats
+Production status: Create video from the instructions below — do not substitute a different aircraft model.
+Required screen-recording sequence
+Navigate to the official AA planes page and locate Boeing 787-8 under its manufacturer heading.
+Click the Boeing 787-8 accordion / expand control so its full specification panel opens.
+Pause on the expanded heading and total seat count; zoom in enough for the model name and seat total to be readable.
+Move down to the cabin table. Show every cabin class and all columns: seat count, seat pitch, seat width, Wi-Fi, entertainment and power.
+If multiple versions are listed, show each version heading and its complete table before moving on.
+Scroll to the Cargo compartment table and show each door row, dimensions and weight limits.
+Finish with a short full-page view or title card naming the aircraft. Do not claim a video has been created by this document.
+Cabin configuration data to verify on screen
+Cabin class / version
+Seats
+Seat pitch
+Seat width
+Wi-Fi
+Entertainment
+Power
+Flagship Business
+20
+Lie-flat
+21 in
+Available
+Seatback screen
+Available
+Premium Economy
+28
+38 in
+19 in
+Available
+Seatback screen
+Available
+Main Cabin Extra
+48
+35–36 in
+17.2–17.6 in
+Available
+Seatback screen
+Available
+Main Cabin
+138
+31 in
+16.2–18.1 in
+Available
+Seatback screen
+Available
+Cargo compartment (show this section): Bulk: 45 × 40 in, 500 lb max; Cargo ULD container: 58 × 73 in, 500 lb max.
+Editor notes
+Keep the browser page and expanded accordion visible during the specification walkthrough.
+Use readable zoom/crops; do not crop out column headings or units.
+Preserve the exact values shown on the live official page. If the page changes, follow the live page and flag differences before editing.
+Add licensed aircraft photos/video only after checking the individual asset's license and attribution requirements.
+Official source: https://www.aa.com/web/i18n/travel-info/experience/planes/planes.html
+VIDEO ORDER 12 — Boeing 787-9
+Aircraft / configuration: Boeing 787-9
+Seat total shown on AA page: Version 1 – 285 seats; Version 2 – 244 seats
+Production status: Create video from the instructions below — do not substitute a different aircraft model.
+Required screen-recording sequence
+Navigate to the official AA planes page and locate Boeing 787-9 under its manufacturer heading.
+Click the Boeing 787-9 accordion / expand control so its full specification panel opens.
+Pause on the expanded heading and total seat count; zoom in enough for the model name and seat total to be readable.
+Move down to the cabin table. Show every cabin class and all columns: seat count, seat pitch, seat width, Wi-Fi, entertainment and power.
+If multiple versions are listed, show each version heading and its complete table before moving on.
+Scroll to the Cargo compartment table and show each door row, dimensions and weight limits.
+Finish with a short full-page view or title card naming the aircraft. Do not claim a video has been created by this document.
+Cabin configuration data to verify on screen
+Cabin class / version
+Seats
+Seat pitch
+Seat width
+Wi-Fi
+Entertainment
+Power
+Version 1 – Flagship Business
+30
+Lie-flat
+21 in
+Available
+Seatback screen
+Available
+Version 1 – Premium Economy
+21
+38 in
+19 in
+Available
+Seatback screen
+Available
+Version 1 – Main Cabin Extra
+34
+35 in
+17.2 in
+Available
+Seatback screen
+Available
+Version 1 – Main Cabin
+200
+31 in
+17.2 in
+Available
+Seatback screen
+Available
+Version 2 – Flagship Suite Preferred
+8
+Lie-flat
+21–22 in
+Available
+Seatback screen
+Available
+Version 2 – Flagship Suite
+43
+Lie-flat
+21–22 in
+Available
+Seatback screen
+Available
+Version 2 – Premium Economy
+32
+38 in
+19–19.5 in
+Available
+Seatback screen
+Available
+Version 2 – Main Cabin Extra
+18
+34 in
+17.6 in
+Available
+Seatback screen
+Available
+Version 2 – Main Cabin
+143
+31 in
+16.5–17.6 in
+Available
+Seatback screen
+Available
+Cargo compartment (show this section): Bulk: 45 × 40 in, 500 lb max; Cargo ULD container: 58 × 73 in, 500 lb max.
+Editor notes
+Keep the browser page and expanded accordion visible during the specification walkthrough.
+Use readable zoom/crops; do not crop out column headings or units.
+Preserve the exact values shown on the live official page. If the page changes, follow the live page and flag differences before editing.
+Add licensed aircraft photos/video only after checking the individual asset's license and attribution requirements.
+Official source: https://www.aa.com/web/i18n/travel-info/experience/planes/planes.html
+VIDEO ORDER 13 — Bombardier CRJ700
+Aircraft / configuration: Bombardier CRJ700
+Seat total shown on AA page: 65 seats
+Production status: Create video from the instructions below — do not substitute a different aircraft model.
+Required screen-recording sequence
+Navigate to the official AA planes page and locate Bombardier CRJ700 under its manufacturer heading.
+Click the Bombardier CRJ700 accordion / expand control so its full specification panel opens.
+Pause on the expanded heading and total seat count; zoom in enough for the model name and seat total to be readable.
+Move down to the cabin table. Show every cabin class and all columns: seat count, seat pitch, seat width, Wi-Fi, entertainment and power.
+If multiple versions are listed, show each version heading and its complete table before moving on.
+Scroll to the Cargo compartment table and show each door row, dimensions and weight limits.
+Finish with a short full-page view or title card naming the aircraft. Do not claim a video has been created by this document.
+Cabin configuration data to verify on screen
+Cabin class / version
+Seats
+Seat pitch
+Seat width
+Wi-Fi
+Entertainment
+Power
+First
+9
+37 in
+19.5–21 in
+Available
+Personal device
+Not available
+Main Cabin Extra
+12
+Bulkhead/exit row
+16.8–17.3 in
+Available
+Personal device
+Not available
+Main Cabin
+44
+31 in
+16.8–17.3 in
+Available
+Personal device
+Not available
+Cargo compartment (show this section): Forward: 20 × 42 in; Aft: 33 × 43 in. Max distributed weight: 75 lb/sq ft (366.182 kg/sq m).
+Editor notes
+Keep the browser page and expanded accordion visible during the specification walkthrough.
+Use readable zoom/crops; do not crop out column headings or units.
+Preserve the exact values shown on the live official page. If the page changes, follow the live page and flag differences before editing.
+Add licensed aircraft photos/video only after checking the individual asset's license and attribution requirements.
+Official source: https://www.aa.com/web/i18n/travel-info/experience/planes/planes.html
+VIDEO ORDER 14 — Bombardier CRJ900
+Aircraft / configuration: Bombardier CRJ900
+Seat total shown on AA page: 76–79 seats
+Production status: Create video from the instructions below — do not substitute a different aircraft model.
+Required screen-recording sequence
+Navigate to the official AA planes page and locate Bombardier CRJ900 under its manufacturer heading.
+Click the Bombardier CRJ900 accordion / expand control so its full specification panel opens.
+Pause on the expanded heading and total seat count; zoom in enough for the model name and seat total to be readable.
+Move down to the cabin table. Show every cabin class and all columns: seat count, seat pitch, seat width, Wi-Fi, entertainment and power.
+If multiple versions are listed, show each version heading and its complete table before moving on.
+Scroll to the Cargo compartment table and show each door row, dimensions and weight limits.
+Finish with a short full-page view or title card naming the aircraft. Do not claim a video has been created by this document.
+Cabin configuration data to verify on screen
+Cabin class / version
+Seats
+Seat pitch
+Seat width
+Wi-Fi
+Entertainment
+Power
+First
+9–12
+37–38 in
+19.6–19.7 in
+Available
+Personal device
+Not available
+Main Cabin Extra
+11–24
+34–35 in; bulkhead/exit row
+16.6–17.3 in
+Available
+Personal device
+Not available
+Main Cabin
+40–58
+31 in
+16.6–17.3 in
+Available
+Personal device
+Not available
+Cargo compartment (show this section): Forward: 20 × 42 in; Aft: 33 × 43 in. Max distributed weight: 75 lb/sq ft (366.182 kg/sq m).
+Editor notes
+Keep the browser page and expanded accordion visible during the specification walkthrough.
+Use readable zoom/crops; do not crop out column headings or units.
+Preserve the exact values shown on the live official page. If the page changes, follow the live page and flag differences before editing.
+Add licensed aircraft photos/video only after checking the individual asset's license and attribution requirements.
+Official source: https://www.aa.com/web/i18n/travel-info/experience/planes/planes.html
+VIDEO ORDER 15 — Embraer E145
+Aircraft / configuration: Embraer E145
+Seat total shown on AA page: 50 seats
+Production status: Create video from the instructions below — do not substitute a different aircraft model.
+Required screen-recording sequence
+Navigate to the official AA planes page and locate Embraer E145 under its manufacturer heading.
+Click the Embraer E145 accordion / expand control so its full specification panel opens.
+Pause on the expanded heading and total seat count; zoom in enough for the model name and seat total to be readable.
+Move down to the cabin table. Show every cabin class and all columns: seat count, seat pitch, seat width, Wi-Fi, entertainment and power.
+If multiple versions are listed, show each version heading and its complete table before moving on.
+Scroll to the Cargo compartment table and show each door row, dimensions and weight limits.
+Finish with a short full-page view or title card naming the aircraft. Do not claim a video has been created by this document.
+Cabin configuration data to verify on screen
+Cabin class / version
+Seats
+Seat pitch
+Seat width
+Wi-Fi
+Entertainment
+Power
+Main Cabin Extra
+3
+Exit row
+17 in
+Not available
+Not listed
+Not available
+Main Cabin
+47
+31 in
+17 in
+Not available
+Not listed
+Not available
+Cargo compartment (show this section): Aft: 30 × 39 in. Max distributed weight: 80 lb/sq ft (390.594 kg/sq m).
+Editor notes
+Keep the browser page and expanded accordion visible during the specification walkthrough.
+Use readable zoom/crops; do not crop out column headings or units.
+Preserve the exact values shown on the live official page. If the page changes, follow the live page and flag differences before editing.
+Add licensed aircraft photos/video only after checking the individual asset's license and attribution requirements.
+Official source: https://www.aa.com/web/i18n/travel-info/experience/planes/planes.html
+VIDEO ORDER 16 — Embraer E170
+Aircraft / configuration: Embraer E170
+Seat total shown on AA page: 65 seats
+Production status: Create video from the instructions below — do not substitute a different aircraft model.
+Required screen-recording sequence
+Navigate to the official AA planes page and locate Embraer E170 under its manufacturer heading.
+Click the Embraer E170 accordion / expand control so its full specification panel opens.
+Pause on the expanded heading and total seat count; zoom in enough for the model name and seat total to be readable.
+Move down to the cabin table. Show every cabin class and all columns: seat count, seat pitch, seat width, Wi-Fi, entertainment and power.
+If multiple versions are listed, show each version heading and its complete table before moving on.
+Scroll to the Cargo compartment table and show each door row, dimensions and weight limits.
+Finish with a short full-page view or title card naming the aircraft. Do not claim a video has been created by this document.
+Cabin configuration data to verify on screen
+Cabin class / version
+Seats
+Seat pitch
+Seat width
+Wi-Fi
+Entertainment
+Power
+First
+12
+37 in
+19.9 in
+Not available
+Not available
+Not available
+Main Cabin Extra
+20
+34 in
+18.2–19.3 in
+Not available
+Not available
+Not available
+Main Cabin
+33
+30 in
+18.2–19.3 in
+Not available
+Not available
+Not available
+Cargo compartment (show this section): Forward: 35 × 43 in; max distributed weight 100 lb/sq ft (488.242 kg/sq m); max weight 3,020 lb (1,369.85 kg). Aft: 30 × 39 in; same max distributed weight; max weight 2,271 lb (1,030.11 kg).
+Editor notes
+Keep the browser page and expanded accordion visible during the specification walkthrough.
+Use readable zoom/crops; do not crop out column headings or units.
+Preserve the exact values shown on the live official page. If the page changes, follow the live page and flag differences before editing.
+Add licensed aircraft photos/video only after checking the individual asset's license and attribution requirements.
+Official source: https://www.aa.com/web/i18n/travel-info/experience/planes/planes.html
+VIDEO ORDER 17 — Embraer E175
+Aircraft / configuration: Embraer E175
+Seat total shown on AA page: 76 seats
+Production status: Create video from the instructions below — do not substitute a different aircraft model.
+Required screen-recording sequence
+Navigate to the official AA planes page and locate Embraer E175 under its manufacturer heading.
+Click the Embraer E175 accordion / expand control so its full specification panel opens.
+Pause on the expanded heading and total seat count; zoom in enough for the model name and seat total to be readable.
+Move down to the cabin table. Show every cabin class and all columns: seat count, seat pitch, seat width, Wi-Fi, entertainment and power.
+If multiple versions are listed, show each version heading and its complete table before moving on.
+Scroll to the Cargo compartment table and show each door row, dimensions and weight limits.
+Finish with a short full-page view or title card naming the aircraft. Do not claim a video has been created by this document.
+Cabin configuration data to verify on screen
+Cabin class / version
+Seats
+Seat pitch
+Seat width
+Wi-Fi
+Entertainment
+Power
+First
+12
+37 in
+19.9 in
+Available
+Personal device
+Not available
+Main Cabin Extra
+20
+34 in
+18.2–19.3 in
+Available
+Personal device
+Not available
+Main Cabin
+44
+30 in
+18.2–19.3 in
+Available
+Personal device
+Not available
+Cargo compartment (show this section): Forward: 35 × 43 in; max distributed weight 100 lb/sq ft (488.243 kg/sq m). Aft: 30 × 39 in; max distributed weight 100 lb/sq ft (488.243 kg/sq m); max weight not available.
+Editor notes
+Keep the browser page and expanded accordion visible during the specification walkthrough.
+Use readable zoom/crops; do not crop out column headings or units.
+Preserve the exact values shown on the live official page. If the page changes, follow the live page and flag differences before editing.
+Add licensed aircraft photos/video only after checking the individual asset's license and attribution requirements.
+Official source: https://www.aa.com/web/i18n/travel-info/experience/planes/planes.html
+Final delivery checklist
+17 separate video files delivered, one for each aircraft order.
+Every aircraft accordion was clicked open and recorded.
+Every cabin class and all visible specification columns were shown.
+Multiple aircraft versions were shown separately where applicable.
+Cargo compartment details were included where the official page lists them.
+No unsupported claims or substitute aircraft visuals were used.
+Any third-party media has verified reuse rights and required attribution.
+Source and accuracy note: Aircraft names, seating configurations and specification values in this order file were transcribed from the American Airlines official planes page as accessed for this task. Always re-check the live page during production.

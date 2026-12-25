@@ -35,3 +35,10 @@ Phone number is 877-297-0699 (NOT 897). Thumbnail badge: 'CALL FOR INFO, BOOK OR
 
 ## Update Dec 24 2026 (user)
 Thumbnail MUST include the interior-photo inset: set "inset":"<interior img key>" in the spec's "thumb" (flightvid.py draws it bottom-left with label 'INTERIOR PHOTOS INSIDE'). Look at the thumbnail before upload to confirm the inset shows.
+
+
+## American Airlines videos (started Dec 25 2026, user chat)
+Order file: orders/American_Aircraft_Video_Production_Orders.docx (text copy: orders/American_orders_extract.txt). 17 briefs: A319, A320, A321, A321 Transcon, A321neo, A321XLR, 737-800, 737 MAX 8, 777-200, 777-300ER, 787-8, 787-9, CRJ700, CRJ900, E145, E170, E175. Only link in the file: https://www.aa.com/web/i18n/travel-info/experience/planes/planes.html (checked Dec 25: loads, every seat total and cabin row in the file matches the live page; the page HTML has the tables, curl -L -A "Mozilla/5.0" works).
+Done so far (state.json "american_done"): 737-800, A319. Number on screen: 833-861-7710 (thumb_number). Brand disclosure: DialAirfares is not affiliated with American Airlines.
+Same builder (flightvid.py) and ElevenLabs flow as Delta. Photos: only CC BY / CC BY-SA / CC0; Flickr static images often 403 and upload.wikimedia.org often 429 from the sandbox - then ask the user to attach photos. Flickr photos whose CURRENT licence is NC/ND (e.g. Edward Russell erussell1984) are a licence conflict - flag before use. Never show another aircraft's cabin as this aircraft's; label example cabins. The docx briefs ask for screen-recording style walkthroughs of the aa.com accordion; the videos made so far are narrated photo videos - confirm with the user which style they want.
+ElevenLabs: runbook free account had 766 chars left on Dec 25; the second (starter) connector account was used for American voiceovers (voice iLODXmmvhNvcXUUOnMgO, eleven_multilingual_v2).
