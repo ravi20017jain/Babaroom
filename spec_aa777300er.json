@@ -1,0 +1,10 @@
+{"name":"American_777-300ER_Review","number":"833-861-7710","brand":"DialAirfares","phone_img":"cab1",
+ "scenes":[["cab2","CABIN REVIEW","AMERICAN BOEING 777-300ER","Example photo: American 777-300 Flagship cabin",null,"L"],
+ ["card_v1","VERSION 1","304 SEATS. 4 CABINS.","Business • Premium Economy • Extra • Main",null,"R"],
+ ["cab1","FLAGSHIP BUSINESS","60 SEATS • LIE-FLAT","20.5-21.5 in wide • example Flagship cabin",null,"L"],
+ ["card_v1_eco","VERSION 1","28 PREMIUM • 28 EXTRA • 188 MAIN","38 in • 34 in • 31 in pitch",null,"R"],
+ ["card_v2","VERSION 2","330 SEATS. 5 CABINS.","Suite Preferred • Suite • Premium • Extra • Main",null,"L"],
+ ["cab2","FLAGSHIP SUITES","8 PREFERRED • 62 SUITES","Lie-flat • example Flagship cabin",null,"R"],
+ ["card_v2_eco","VERSION 2","44 PREMIUM • 30 EXTRA • 186 MAIN","Same pitch: 38 in • 34 in • 31 in",null,"L"],
+ ["card_v2_conn","ON BOARD","WI-FI • POWER • SEATBACK SCREEN","Version 2 also lists Bluetooth",null,"R"]],
+ "thumb":{"img":"thumbbg","l1":"AMERICAN BOEING 777-300ER","banner":"BUSINESS VS MAIN CABIN","inset":"cab1","inset_label":"EXAMPLE CABIN PHOTO"},"thumb_number":"833-861-7710"}
