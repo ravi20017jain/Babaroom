@@ -1,0 +1,71 @@
+{
+ "name": "American_A321_Review",
+ "number": "833-861-7710",
+ "brand": "DialAirfares",
+ "phone_img": "cab",
+ "scenes": [
+  [
+   "ext",
+   "CABIN REVIEW",
+   "AMERICAN AIRBUS A321",
+   "First vs Main Cabin Extra vs Main Cabin",
+   null,
+   "L"
+  ],
+  [
+   "card_all",
+   "THE AIRCRAFT",
+   "190 SEATS. 3 CABINS.",
+   "First \u2022 Main Cabin Extra \u2022 Main Cabin",
+   null,
+   "R"
+  ],
+  [
+   "card_first",
+   "AMERICAN FIRST",
+   "20 SEATS \u2022 37 IN PITCH",
+   "21 in wide",
+   null,
+   "L"
+  ],
+  [
+   "card_mce",
+   "MAIN CABIN EXTRA",
+   "35 SEATS \u2022 34 IN PITCH",
+   "16.6-18.7 in wide \u2022 bulkhead, exit row",
+   null,
+   "R"
+  ],
+  [
+   "cab",
+   "MAIN CABIN",
+   "135 SEATS \u2022 30 IN PITCH",
+   "16.3-18.7 in wide \u2022 example cabin photo",
+   null,
+   "L"
+  ],
+  [
+   "card_conn",
+   "ON BOARD",
+   "WI-FI \u2022 POWER \u2022 ENTERTAINMENT",
+   "Personal device, per American's A321 page",
+   null,
+   "R"
+  ],
+  [
+   "cab",
+   "GOOD TO KNOW",
+   "EXAMPLE CABIN, NOT THIS AIRCRAFT",
+   "Check your seat map before you book",
+   null,
+   "L"
+  ]
+ ],
+ "thumb": {
+  "img": "thumbbg",
+  "l1": "AMERICAN AIRBUS A321",
+  "banner": "FIRST VS MAIN CABIN",
+  "inset": "cab"
+ },
+ "thumb_number": "833-861-7710"
+}
