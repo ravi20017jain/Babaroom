@@ -1,0 +1,10 @@
+{"name":"American_A321neo_Review","number":"833-861-7710","brand":"DialAirfares","phone_img":"cab",
+ "scenes":[
+  ["cab","CABIN REVIEW","AMERICAN AIRBUS A321neo","First vs Main Cabin Extra vs Main Cabin",null,"L"],
+  ["card_all","THE AIRCRAFT","196 SEATS. 3 CABINS.","First  \u2022  Main Cabin Extra  \u2022  Main Cabin",null,"R"],
+  ["card_first","AMERICAN FIRST","20 SEATS  \u2022  37 IN PITCH","21 in wide",null,"L"],
+  ["card_mce","MAIN CABIN EXTRA","35 SEATS  \u2022  34-39 IN PITCH","16.6-18.7 in wide",null,"R"],
+  ["cab","MAIN CABIN","141 SEATS  \u2022  30 IN PITCH","16.3-18.7 in wide  \u2022  economy cabin photo",null,"L"],
+  ["card_conn","ON BOARD","WI-FI  \u2022  POWER  \u2022  ENTERTAINMENT","Personal device, per American's A321neo page",null,"R"],
+  ["cab","GOOD TO KNOW","PHOTO: ECONOMY CABIN, NOT FIRST","Check your seat map before you book",null,"L"]],
+ "thumb":{"img":"thumbbg","l1":"AMERICAN AIRBUS A321neo","banner":"FIRST VS MAIN CABIN","inset":"cab"},"thumb_number":"833-861-7710"}
