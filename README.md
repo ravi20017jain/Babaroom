@@ -54,3 +54,5 @@ ElevenLabs: runbook free account had 766 chars left on Dec 25; the second (start
 
 ### Upload fallback (Dec 25 2026, from Salman)
 - Zapier youtube_upload_video is often "throttled". If an upload does not go through, ALWAYS send Salman the manual-upload pack (Title, Description, Tags, Video URL, Thumbnail URL + the files) in the same reply. Salman uploads manually, then Claude checks the channel (youtube_make_api_get_request search forMine) and marks the aircraft done in state.json.
+
+UPLOAD RULE (user, Dec 26 2026, strict): NEVER upload a video until the user has said "Yes Upload" for THAT video. Pasting a licence, author name or other info is NOT upload approval; "Next Video" is NOT approval. Every American video needs a cabin photo scene and a thumbnail inset that shows the cabin; if a cabin photo is missing, stop and ask before building a draft. (CRJ900 aKhUfeFvCIA was uploaded without approval and without cabin photos; user stopped it and will delete it.)
