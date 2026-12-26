@@ -1,0 +1,10 @@
+{"name":"American_787-9_Review","number":"833-861-7710","brand":"DialAirfares","phone_img":"cabA",
+ "scenes":[["cabA","CABIN REVIEW","AMERICAN BOEING 787-9","Example photo: American 787-9 Main Cabin",null,"L"],
+ ["card_v1","VERSION 1","285 SEATS. 4 CABINS.","Business • Premium Economy • Extra • Main",null,"R"],
+ ["card_v1_top","VERSION 1","30 BUSINESS • 21 PREMIUM","Lie-flat 21 in • 38 in pitch, 19 in wide",null,"L"],
+ ["cabB","VERSION 1","34 EXTRA • 200 MAIN","35 in • 31 in pitch • example 787-9 Main Cabin",null,"R"],
+ ["card_v2","VERSION 2","244 SEATS. 5 CABINS.","Suite Preferred • Suite • Premium • Extra • Main",null,"L"],
+ ["card_v2_top","VERSION 2","8 PREFERRED • 43 SUITES • 32 PREMIUM","Suites lie-flat • Premium 38 in pitch",null,"R"],
+ ["card_v2_eco","VERSION 2","18 EXTRA • 143 MAIN","34 in • 31 in pitch",null,"L"],
+ ["card_conn","ON BOARD","WI-FI • POWER • SEATBACK SCREEN","Per American's 787-9 page",null,"R"]],
+ "thumb":{"img":"thumbbg","l1":"AMERICAN BOEING 787-9","banner":"BUSINESS VS MAIN CABIN","inset":"cabB","inset_label":"EXAMPLE 787-9 CABIN"},"thumb_number":"833-861-7710"}
