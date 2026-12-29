@@ -88,5 +88,7 @@
     "CRJ550 (skipped by user Dec 29)",
     "CRJ200 (skipped by user Dec 29)",
     "ERJ145XR (skipped by user Dec 29)"
-  ]
+  ],
+  "ba_info": "British Airways series: order file ba/order.docx (13 aircraft, A319-100 first). Phone on screen 833-861-7710 (user Dec 29), brand DialAirfares. Short ~50s style unless user says otherwise.",
+  "ba_done": []
 }
