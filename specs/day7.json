@@ -1,0 +1,18 @@
+{"day":7,"hook":"GBP manage karna\nitna mushkil?",
+ "sents":[
+ {"hi":"अपने बिजनेस की Google Business Profile मैनेज करने में बहुत समय लगता है?","rom":"Apne business ki Google Business Profile manage karne mein bahut samay lagta hai?"},
+ {"hi":"कभी बिजनेस की जानकारी अपडेट करनी है, कभी फोटो और पोस्ट्स मैनेज करनी हैं, तो कभी कस्टमर रिव्यूज़ का जवाब देना है।","rom":"Kabhi business ki jaankari update karni hai, kabhi photo aur posts manage karni hain, to kabhi customer reviews ka jawab dena hai."},
+ {"hi":"इन्हीं कामों को आसान बनाने के लिए है LocalTuneUp!","rom":"Inhi kaamon ko aasaan banane ke liye hai LocalTuneUp!"},
+ {"hi":"LocalTuneUp एक ऐसा प्लेटफॉर्म है, जहां आप अपने Google Business Profile की जानकारी, फोटो, सर्विसेज़, पोस्ट्स और कस्टमर रिव्यूज़ को एक ही जगह से मैनेज कर सकते हैं।","rom":"LocalTuneUp ek aisa platform hai, jahan aap apne Google Business Profile ki jaankari, photo, services, posts aur customer reviews ko ek hi jagah se manage kar sakte hain."},
+ {"hi":"चाहे आपका एक बिजनेस हो या कई लोकेशन्स, अपने बिजनेस की ऑनलाइन प्रेजेंस को बेहतर तरीके से मैनेज कीजिए।","rom":"Chahe aapka ek business ho ya kai locations, apne business ki online presence ko behtar tarike se manage kijiye."},
+ {"hi":"अब अपने लोकल बिजनेस को मैनेज करना बनाइए आसान।","rom":"Ab apne local business ko manage karna banaiye aasaan."},
+ {"hi":"LocalTuneUp के बारे में अधिक जानने के लिए आज ही WhatsApp पर संपर्क कीजिए!","rom":"LocalTuneUp ke baare mein adhik jaanne ke liye aaj hi WhatsApp par sampark kijiye!"}],
+ "end_at":"s6:aaj","whatsapp_at":"s6:whatsapp",
+ "scenes":[
+  {"first":0,"head":"Profile manage karna\nbahut time leta hai?","beats":[{"vis":"ill:owner","args":{"icp":"cafe","mood":"angry","say":"Itna saara kaam!"}}],
+   "pills":[{"label":"Bahut samay","state":"bad","at":"s0:samay"}]},
+  {"first":1,"head":"Roz ke itne kaam","beats":[{"vis":"ill:checklist","args":{"title":"Profile ke kaam","items":["Jaankari update","Photo aur posts","Review ka jawab"],"good":false}},{"vis":"ill:stars","args":{"rating":4,"text":"Bahut accha experience","reply":""},"at":"s1:reviews"}],
+   "pills":[{"label":"Jaankari update","state":"bad","at":"s1:jaankari"},{"label":"Photo aur posts","state":"bad","at":"s1:photo"},{"label":"Review ka jawab","state":"bad","at":"s1:jawab"}]},
+  {"first":2,"head":"LocalTuneUp:\nek hi jagah se sab","beats":[{"vis":"img:site_home"},{"vis":"img:bb/info","at":"s3:jaankari"},{"vis":"img:bb/photos","at":"s3:photo"},{"vis":"img:posts","at":"s3:posts"},{"vis":"img:reviewsE","at":"s3:customer"},{"vis":"ill:map_grow","args":{"label":"Kai locations, ek jagah","pins":6},"at":"s4"},{"vis":"img:bb/header","at":"s5"}],
+   "pills":[{"label":"Ek hi jagah se","at":"s3:ek"},{"label":"Photo aur Posts","at":"s3:posts"},{"label":"Reviews","at":"s3:reviews"},{"label":"Kai locations","at":"s4:kai"}]}
+ ]}
