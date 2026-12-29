@@ -76,7 +76,8 @@
     "737-900ER (AGv3xF0c8uI)",
     "E175 (U-bAKU5B9hQ, uploaded by user)",
     "737-800 (opX2hS_wUPk)",
-    "737-900 (xQVznAT8qOQ)"
+    "737-900 (xQVznAT8qOQ)",
+    "CRJ700 (XBt5WT2WMrs, uploaded manually by user)"
   ],
   "united_skipped": [
     "737-700 (user skipped Dec 29, no verified cabin photo)",
@@ -84,6 +85,5 @@
     "A319-100 (skipped by user Dec 29)",
     "E170 (skipped by user Dec 29)",
     "CRJ700 (skipped by user Dec 29)"
-  ],
-  "united_pending_upload": "CRJ700 (approved Dec 29; Zapier throttled; media hosted in media/; manual pack sent)"
+  ]
 }
