@@ -93,5 +93,7 @@
   "ba_done": [
     "A319-100 (2pWmF0GvQIM)"
   ],
-  "ba_skipped": []
+  "ba_skipped": [
+    "A320-200 (skipped by user Dec 30)"
+  ]
 }
