@@ -92,7 +92,8 @@
  "ba_info": "British Airways series: order file ba/order.docx (13 aircraft, A319-100 first). Phone on screen 833-861-7710 (user Dec 29), brand DialAirfares. Short ~50s style unless user says otherwise.",
  "ba_done": [
   "A319-100 (2pWmF0GvQIM)",
-  "A321-200 (gCK2SsIOxNM)"
+  "A321-200 (gCK2SsIOxNM)",
+  "A380-800 (xnF85jNdASM)"
  ],
  "ba_skipped": [
   "A320-200 (skipped by user Dec 30)",
