@@ -104,7 +104,8 @@
   "A321neo (skipped by user Dec 30)",
   "777-300 (skipped by user Dec 30)",
   "787-8 (skipped by user Dec 30)",
-  "787-9 (skipped by user Dec 30)"
+  "787-9 (skipped by user Dec 30)",
+  "A350-1000"
  ],
  "sw_info": {
   "note": "Southwest order file Dec 30 (sw/order.txt, from Southwest_Airlines_Fleet_Specifications.docx). Queue: 737-700, 737 MAX 7, 737-800, 737 MAX 8. Phone not yet given by user. Short video style.",
