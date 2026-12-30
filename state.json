@@ -1,100 +1,101 @@
 {
-  "done": [
-    "717",
-    "A320",
-    "CRJ900",
-    "E175",
-    "A319",
-    "737-900ER",
-    "767-300ER",
-    "A220-100",
-    "A220-300",
-    "A330-200",
-    "A330-300",
-    "A330-900neo"
-  ],
-  "queue": [
-    "CRJ900",
-    "E175",
-    "A319",
-    "A220-100",
-    "A220-300",
-    "737-900ER",
-    "767-300ER",
-    "A330-200",
-    "A330-300",
-    "A330-900neo",
-    "A350-900",
-    "CRJ700",
-    "CRJ550",
-    "E170",
-    "A321"
-  ],
-  "skipped": [
-    "757-300",
-    "A350-900",
-    "CRJ550",
-    "CRJ700",
-    "A321",
-    "E170"
-  ],
-  "american_done": [
-    "737-800",
-    "A319",
-    "A320",
-    "A321neo",
-    "A321",
-    "A321 Transcon",
-    "A321XLR",
-    "737 MAX 8",
-    "777-200",
-    "777-300ER",
-    "787-8",
-    "787-9",
-    "CRJ700",
-    "CRJ900",
-    "E145",
-    "E170"
-  ],
-  "american_skipped": [
-    "E175"
-  ],
-  "united_done": [
-    "777-300ER",
-    "777-200ER",
-    "777-200 (LyPNUoQoNG0)",
-    "787-10 (kw4tBI9PzLY)",
-    "787-9 (44yslb_Q3Ko)",
-    "787-8 (boSKqNz3Aas)",
-    "767-400ER (f_Wv7piJadU)",
-    "767-300ER (50CEcT3qubE)",
-    "757-300 (8mhYk2r00KI)",
-    "757-200 (78WbERThKXs)",
-    "737 MAX 9 (Uh7wKKugOQI)",
-    "A321neo (vNwuyD-jS4g)",
-    "737 MAX 8 (0xgdsdcG74Y)",
-    "737-900ER (AGv3xF0c8uI)",
-    "E175 (U-bAKU5B9hQ, uploaded by user)",
-    "737-800 (opX2hS_wUPk)",
-    "737-900 (xQVznAT8qOQ)",
-    "CRJ700 (XBt5WT2WMrs, uploaded manually by user)"
-  ],
-  "united_skipped": [
-    "737-700 (user skipped Dec 29, no verified cabin photo)",
-    "A320-200 (skipped by user Dec 29)",
-    "A319-100 (skipped by user Dec 29)",
-    "E170 (skipped by user Dec 29)",
-    "CRJ700 (skipped by user Dec 29)",
-    "CRJ550 (skipped by user Dec 29)",
-    "CRJ200 (skipped by user Dec 29)",
-    "ERJ145XR (skipped by user Dec 29)"
-  ],
-  "ba_info": "British Airways series: order file ba/order.docx (13 aircraft, A319-100 first). Phone on screen 833-861-7710 (user Dec 29), brand DialAirfares. Short ~50s style unless user says otherwise.",
-  "ba_done": [
-    "A319-100 (2pWmF0GvQIM)"
-  ],
-  "ba_skipped": [
-    "A320-200 (skipped by user Dec 30)",
-    "A320neo (skipped by user Dec 30)"
-  ]
+ "done": [
+  "717",
+  "A320",
+  "CRJ900",
+  "E175",
+  "A319",
+  "737-900ER",
+  "767-300ER",
+  "A220-100",
+  "A220-300",
+  "A330-200",
+  "A330-300",
+  "A330-900neo"
+ ],
+ "queue": [
+  "CRJ900",
+  "E175",
+  "A319",
+  "A220-100",
+  "A220-300",
+  "737-900ER",
+  "767-300ER",
+  "A330-200",
+  "A330-300",
+  "A330-900neo",
+  "A350-900",
+  "CRJ700",
+  "CRJ550",
+  "E170",
+  "A321"
+ ],
+ "skipped": [
+  "757-300",
+  "A350-900",
+  "CRJ550",
+  "CRJ700",
+  "A321",
+  "E170"
+ ],
+ "american_done": [
+  "737-800",
+  "A319",
+  "A320",
+  "A321neo",
+  "A321",
+  "A321 Transcon",
+  "A321XLR",
+  "737 MAX 8",
+  "777-200",
+  "777-300ER",
+  "787-8",
+  "787-9",
+  "CRJ700",
+  "CRJ900",
+  "E145",
+  "E170"
+ ],
+ "american_skipped": [
+  "E175"
+ ],
+ "united_done": [
+  "777-300ER",
+  "777-200ER",
+  "777-200 (LyPNUoQoNG0)",
+  "787-10 (kw4tBI9PzLY)",
+  "787-9 (44yslb_Q3Ko)",
+  "787-8 (boSKqNz3Aas)",
+  "767-400ER (f_Wv7piJadU)",
+  "767-300ER (50CEcT3qubE)",
+  "757-300 (8mhYk2r00KI)",
+  "757-200 (78WbERThKXs)",
+  "737 MAX 9 (Uh7wKKugOQI)",
+  "A321neo (vNwuyD-jS4g)",
+  "737 MAX 8 (0xgdsdcG74Y)",
+  "737-900ER (AGv3xF0c8uI)",
+  "E175 (U-bAKU5B9hQ, uploaded by user)",
+  "737-800 (opX2hS_wUPk)",
+  "737-900 (xQVznAT8qOQ)",
+  "CRJ700 (XBt5WT2WMrs, uploaded manually by user)"
+ ],
+ "united_skipped": [
+  "737-700 (user skipped Dec 29, no verified cabin photo)",
+  "A320-200 (skipped by user Dec 29)",
+  "A319-100 (skipped by user Dec 29)",
+  "E170 (skipped by user Dec 29)",
+  "CRJ700 (skipped by user Dec 29)",
+  "CRJ550 (skipped by user Dec 29)",
+  "CRJ200 (skipped by user Dec 29)",
+  "ERJ145XR (skipped by user Dec 29)"
+ ],
+ "ba_info": "British Airways series: order file ba/order.docx (13 aircraft, A319-100 first). Phone on screen 833-861-7710 (user Dec 29), brand DialAirfares. Short ~50s style unless user says otherwise.",
+ "ba_done": [
+  "A319-100 (2pWmF0GvQIM)",
+  "A321-200 (gCK2SsIOxNM)"
+ ],
+ "ba_skipped": [
+  "A320-200 (skipped by user Dec 30)",
+  "A320neo (skipped by user Dec 30)"
+ ]
 }
