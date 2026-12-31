@@ -169,7 +169,9 @@
   "facts": "scratchpad/w/ak/order.txt",
   "freighters": "excluded"
  },
- "ak_done": [],
+ "ak_done": [
+  "737-900ER (x-0XrRXaObk)"
+ ],
  "ak_skipped": [
   "787-9",
   "A330-200",
