@@ -150,5 +150,25 @@
   "A321neo",
   "A321neo with Mint",
   "A321LR with Mint"
- ]
+ ],
+ "ak_info": {
+  "queue": [
+   "787-9",
+   "A330-200",
+   "A321-200neo",
+   "737-9 MAX",
+   "737-900ER",
+   "737-8 MAX",
+   "737-800",
+   "737-700",
+   "717-200",
+   "E175 Horizon",
+   "E175 SkyWest"
+  ],
+  "phone": "unknown - ask user",
+  "facts": "scratchpad/w/ak/order.txt",
+  "freighters": "excluded"
+ },
+ "ak_done": [],
+ "ak_skipped": []
 }
