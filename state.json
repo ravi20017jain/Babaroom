@@ -124,5 +124,21 @@
  "sw_skipped": [
   "737-700",
   "737 MAX 7"
- ]
+ ],
+ "jb_info": {
+  "note": "order file JetBlue_Aircraft_Video_Research_Guide.docx (Dec 31 2026); facts in w/jb/order.txt",
+  "queue": [
+   "A220-300",
+   "A320 Classic",
+   "A320 Restyled",
+   "A321 Classic",
+   "A321 Classic with Mint",
+   "A321neo",
+   "A321neo with Mint",
+   "A321LR with Mint"
+  ],
+  "phone": "unknown - ask user"
+ },
+ "jb_done": [],
+ "jb_skipped": []
 }
