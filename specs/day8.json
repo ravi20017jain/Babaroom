@@ -1,0 +1,19 @@
+{"day":8,"hook":"Profile banana\nkaafi nahi!",
+ "sents":[
+ {"hi":"क्या आप जानते हैं कि Google Business Profile को सिर्फ बनाना ही काफी नहीं है?","rom":"Kya aap jaante hain ki Google Business Profile ko sirf banana hi kaafi nahi hai?"},
+ {"hi":"एक बिजनेस प्रोफाइल को सही तरीके से मैनेज करना भी उतना ही जरूरी है।","rom":"Ek business profile ko sahi tarike se manage karna bhi utna hi zaroori hai."},
+ {"hi":"सबसे पहले बिजनेस की सही जानकारी अपडेट करें, जैसे नाम, एड्रेस, फोन नंबर और बिजनेस टाइमिंग।","rom":"Sabse pehle business ki sahi jaankari update karein, jaise naam, address, phone number aur business timing."},
+ {"hi":"इसके बाद अपनी लेटेस्ट फोटोज़, सर्विसेज़ और बिजनेस पोस्ट्स को मैनेज करें।","rom":"Iske baad apni latest photos, services aur business posts ko manage karein."},
+ {"hi":"साथ ही ग्राहकों के रिव्यूज़ पर नजर रखें और उन्हें समय पर जवाब दें।","rom":"Saath hi grahakon ke reviews par nazar rakhein aur unhe samay par jawab dein."},
+ {"hi":"ये सभी काम एक ही जगह से मैनेज करना चाहते हैं?","rom":"Ye sabhi kaam ek hi jagah se manage karna chahte hain?"},
+ {"hi":"तो इस्तेमाल कीजिए LocalTuneUp!","rom":"To istemaal kijiye LocalTuneUp!"},
+ {"hi":"अपने Google Business Profile को बेहतर तरीके से मैनेज करने के लिए आज ही WhatsApp पर संपर्क करें।","rom":"Apne Google Business Profile ko behtar tarike se manage karne ke liye aaj hi WhatsApp par sampark karein."}],
+ "end_at":"s7:aaj","whatsapp_at":"s7:whatsapp",
+ "scenes":[
+  {"first":0,"head":"Profile banana\nhi kaafi nahi","beats":[{"vis":"ill:storefront","args":{"icp":"gym","mode":"empty","name":"Aapka Gym","cap":"Profile bani, par manage nahi"}},{"vis":"ill:profile","args":{"mode":"bad","name":"Aapka Gym","fields":["Photo","Posts","Reviews"],"cap":"Sirf banana kaafi nahi"},"at":"s1"}],
+   "pills":[{"label":"Sirf banana","state":"bad","at":"s0:banana"},{"label":"Manage zaroori","at":"s1:manage"}]},
+  {"first":2,"head":"Profile manage\nkaise karein?","beats":[{"vis":"ill:checklist","args":{"title":"Sahi jaankari","items":["Naam","Address","Phone number","Business timing"],"good":true}},{"vis":"ill:calendar","args":{"title":"Photos, services, posts","posted":[2,4,7,9,11,14,16,18,21,23]},"at":"s3"},{"vis":"ill:stars","args":{"rating":5,"text":"Bahut badhiya service","reply":"Shukriya, phir aaiyega!"},"at":"s4"},{"vis":"ill:owner","args":{"icp":"gym","mood":"worried","say":"Sab alag-alag jagah?"},"at":"s5"}],
+   "pills":[{"label":"Sahi jaankari","at":"s2:jaankari"},{"label":"Photo aur Posts","at":"s3:photos"},{"label":"Reviews par nazar","at":"s4:nazar"},{"label":"Samay par jawab","at":"s4:jawab"}]},
+  {"first":6,"head":"LocalTuneUp:\nek hi jagah se sab","beats":[{"vis":"img:site_home"},{"vis":"img:bb/header","at":"s7:google"},{"vis":"img:reviewsE","at":"s7:behtar"},{"vis":"img:geogrid","at":"s7:manage"}],
+   "pills":[{"label":"Ek hi jagah","at":"s6:localtuneup"},{"label":"Behtar manage","at":"s7:behtar"}]}
+ ]}
