@@ -1,0 +1,18 @@
+{"day":9,"hook":"Profile hai,\npar optimize nahi?",
+ "sents":[
+ {"hi":"क्या आपकी Google Business Profile बनी हुई है, लेकिन आपने उसे सही तरीके से ऑप्टिमाइज़ किया है?","rom":"Kya aapki Google Business Profile bani hui hai, lekin aapne use sahi tarike se optimize kiya hai?"},
+ {"hi":"सिर्फ बिजनेस का नाम और फोन नंबर डालना ही काफी नहीं है।","rom":"Sirf business ka naam aur phone number daalna hi kaafi nahi hai."},
+ {"hi":"आपकी प्रोफाइल पर सही बिजनेस कैटेगरी, पूरी जानकारी, सर्विसेज़, बिजनेस टाइमिंग और अच्छी क्वालिटी की फोटोज़ होना भी जरूरी है।","rom":"Aapki profile par sahi business category, poori jaankari, services, business timing aur achhi quality ki photos hona bhi zaroori hai."},
+ {"hi":"इसके साथ ही अपने कस्टमर रिव्यूज़ और बिजनेस अपडेट्स पर भी ध्यान दीजिए।","rom":"Iske saath hi apne customer reviews aur business updates par bhi dhyaan dijiye."},
+ {"hi":"एक अच्छी तरह मैनेज की गई प्रोफाइल ग्राहकों को आपके बिजनेस को बेहतर तरीके से समझने में मदद करती है।","rom":"Ek achhi tarah manage ki gayi profile grahakon ko aapke business ko behtar tarike se samajhne mein madad karti hai."},
+ {"hi":"LocalTuneUp के साथ अपने Google Business Profile को बेहतर तरीके से मैनेज कीजिए।","rom":"LocalTuneUp ke saath apne Google Business Profile ko behtar tarike se manage kijiye."},
+ {"hi":"आज ही WhatsApp पर संपर्क कीजिए!","rom":"Aaj hi WhatsApp par sampark kijiye!"}],
+ "end_at":"s6:aaj","whatsapp_at":"s6:whatsapp",
+ "scenes":[
+  {"first":0,"head":"Profile bani hai,\npar optimize?","beats":[{"vis":"ill:owner","args":{"icp":"clinic","mood":"worried","say":"Profile hai, customer kahan?"}},{"vis":"ill:profile","args":{"mode":"bad","name":"Aapka Clinic","fields":["Category","Services","Photos"],"cap":"Sirf naam aur phone kaafi nahi"},"at":"s1"}],
+   "pills":[{"label":"Profile bani hai","at":"s0:bani"},{"label":"Optimize nahi","state":"bad","at":"s0:optimize"},{"label":"Sirf naam, phone","state":"bad","at":"s1:naam"}]},
+  {"first":2,"head":"Optimized profile\nmein kya ho?","beats":[{"vis":"ill:checklist","args":{"title":"Optimized profile","items":["Sahi category","Poori jaankari","Services","Business timing","Achhi photos"],"good":true}},{"vis":"ill:stars","args":{"rating":5,"text":"Bahut achha experience","reply":"Dhanyavaad, phir aaiyega!"},"at":"s3"},{"vis":"ill:compare","args":{"lt":"Adhoori profile","li":["Customer uljhan mein","Kam bharosa"],"rt":"Manage profile","ri":["Business samajh aata hai","Bharosa badhta hai"]},"at":"s4"}],
+   "pills":[{"label":"Sahi category","at":"s2:category"},{"label":"Services aur timing","at":"s2:timing"},{"label":"Achhi photos","at":"s2:photos"},{"label":"Reviews aur updates","at":"s3:reviews"}]},
+  {"first":5,"head":"LocalTuneUp se\nprofile manage karein","beats":[{"vis":"img:site_home"},{"vis":"img:bb/about","at":"s5:google"},{"vis":"img:gm_reviews","at":"s5:behtar"},{"vis":"img:bb/photos","at":"s6"}],
+   "pills":[{"label":"Behtar manage","at":"s5:behtar"}]}
+ ]}
